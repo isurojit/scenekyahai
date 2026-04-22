@@ -1,0 +1,2783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- ═══════════════ SEO META ═══════════════ -->
+<title>SceneKyaHai 🔥 India Ka Ultimate Vibe Check Platform</title>
+<meta name="description" content="SceneKyaHai - India's most viral AI entertainment platform. AI Roast Generator, Career Quiz, Wealth Calculator, Red Flag Test & more. Bilkul free, bilkul desi!" />
+<meta name="keywords" content="india viral quiz, career test india, AI roast generator, Indian personality test, wealth calculator india, red flag green flag test, phone addiction test, startup idea India, expense calculator india, caption generator reels" />
+<meta name="author" content="SceneKyaHai" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://scenekyahai.com" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="SceneKyaHai 🔥 India Ka Vibe Check Platform" />
+<meta property="og:description" content="AI Roasts, Career Quiz, Wealth Calculator, Red Flag Test & more – India's most viral platform!" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://scenekyahai.com" />
+<meta property="og:locale" content="en_IN" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="SceneKyaHai 🔥 India Ka Ultimate Vibe Check" />
+<meta name="twitter:description" content="Try India's most viral tools – AI Roasts, Career Quiz, Wealth Calculator & more!" />
+
+<!-- Schema Markup -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"SceneKyaHai","url":"https://scenekyahai.com","description":"India's viral AI entertainment and utility platform","potentialAction":{"@type":"SearchAction","target":"https://scenekyahai.com/search?q={search_term_string}","query-input":"required name=search_term_string"}}
+</script>
+
+<!-- ═══════════════ FONTS ═══════════════ -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800;900&family=Outfit:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+<!-- ═══════════════ TAILWIND ═══════════════ -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ['"Baloo 2"', 'cursive'],
+        body: ['Outfit', 'sans-serif'],
+        mono: ['"Space Mono"', 'monospace'],
+      }
+    }
+  }
+}
+</script>
+
+<!-- ═══════════════ GOOGLE ADSENSE ═══════════════ -->
+<!-- Replace ca-pub-XXXXXXXXXXXXXXXXX with your actual AdSense publisher ID -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+
+<style>
+/* ════════════════════════════════════════════
+   DESIGN SYSTEM — SCENEKYAHAI
+   Bollywood Cyberpunk × Desi Maximalism
+════════════════════════════════════════════ */
+:root {
+  --saffron: #FF9933;
+  --saffron-light: #FFB347;
+  --electric: #00E5FF;
+  --gold: #FFD700;
+  --rose: #FF4081;
+  --green: #00E676;
+  --deep: #06060F;
+  --surface: #0D0D1C;
+  --card: #12122A;
+  --card-hover: #181835;
+  --border: rgba(255,153,51,0.2);
+  --text: #F0F0FF;
+  --muted: #888899;
+  --glow-saffron: 0 0 30px rgba(255,153,51,0.4);
+  --glow-electric: 0 0 30px rgba(0,229,255,0.4);
+  --glow-gold: 0 0 20px rgba(255,215,0,0.5);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: var(--deep);
+  color: var(--text);
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--saffron); border-radius: 3px; }
+
+/* ── Grain overlay ── */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.4;
+}
+
+/* ════ PAGE MANAGEMENT ════ */
+.page { display: none; min-height: 100vh; }
+.page.active { display: block; }
+
+/* ════ NAVIGATION ════ */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  background: rgba(6,6,15,0.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.8rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-logo {
+  font-family: 'Baloo 2', cursive;
+  font-size: 1.6rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--saffron), var(--gold), var(--electric));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  cursor: pointer;
+  text-decoration: none;
+}
+.nav-links { display: flex; gap: 0.3rem; align-items: center; flex-wrap: wrap; }
+.nav-link {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none; background: transparent;
+  white-space: nowrap;
+}
+.nav-link:hover, .nav-link.active {
+  color: var(--saffron);
+  background: rgba(255,153,51,0.1);
+}
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+}
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--saffron);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 60px; left: 0; right: 0;
+  background: rgba(6,6,15,0.98);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem;
+  z-index: 999;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.mobile-menu.open { display: flex; }
+.mobile-link {
+  padding: 0.7rem 1rem;
+  color: var(--muted);
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.mobile-link:hover { background: rgba(255,153,51,0.1); color: var(--saffron); }
+
+/* ════ HERO / PARALLAX ════ */
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: 60px;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% -10%, rgba(255,153,51,0.15) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 80%, rgba(0,229,255,0.08) 0%, transparent 60%),
+    linear-gradient(180deg, var(--deep) 0%, var(--surface) 100%);
+}
+.parallax-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  pointer-events: none;
+  will-change: transform;
+}
+.orb1 {
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(255,153,51,0.12), transparent);
+  top: -100px; left: -100px;
+}
+.orb2 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(0,229,255,0.1), transparent);
+  bottom: -50px; right: -50px;
+}
+.orb3 {
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(255,64,129,0.08), transparent);
+  top: 40%; left: 60%;
+}
+.mandala {
+  position: absolute;
+  opacity: 0.04;
+  pointer-events: none;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  max-width: 900px;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255,153,51,0.1);
+  border: 1px solid rgba(255,153,51,0.3);
+  padding: 0.4rem 1rem;
+  border-radius: 100px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--saffron);
+  margin-bottom: 1.5rem;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.hero-title {
+  font-family: 'Baloo 2', cursive;
+  font-size: clamp(2.8rem, 8vw, 6rem);
+  font-weight: 900;
+  line-height: 1.05;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #fff 0%, var(--saffron) 40%, var(--gold) 70%, var(--electric) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-sub {
+  font-size: clamp(1rem, 2.5vw, 1.3rem);
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.7;
+  font-weight: 400;
+}
+.hero-cta {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--saffron), #FF6600);
+  color: #fff;
+  font-family: 'Baloo 2', cursive;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.8rem 2rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(255,153,51,0.3);
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(255,153,51,0.5);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+  font-family: 'Baloo 2', cursive;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.8rem 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-ghost:hover {
+  border-color: var(--saffron);
+  color: var(--saffron);
+  background: rgba(255,153,51,0.05);
+}
+.scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+.scroll-indicator::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(to bottom, var(--saffron), transparent);
+}
+
+/* ════ STATS STRIP ════ */
+.stats-strip {
+  background: var(--card);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 1.5rem 0;
+  overflow: hidden;
+}
+.stats-inner {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  padding: 0 1.5rem;
+}
+.stat-item { text-align: center; }
+.stat-num {
+  font-family: 'Baloo 2', cursive;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--saffron);
+  line-height: 1;
+}
+.stat-label { font-size: 0.75rem; color: var(--muted); margin-top: 0.2rem; }
+
+/* ════ TOOLS GRID ════ */
+.section { padding: 5rem 1.5rem; max-width: 1200px; margin: 0 auto; }
+.section-tag {
+  display: inline-block;
+  background: rgba(0,229,255,0.1);
+  border: 1px solid rgba(0,229,255,0.3);
+  color: var(--electric);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.3rem 0.8rem;
+  border-radius: 100px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+}
+.section-title {
+  font-family: 'Baloo 2', cursive;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+.section-sub { color: var(--muted); font-size: 1rem; max-width: 500px; }
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.2rem;
+  margin-top: 3rem;
+}
+.tool-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.tool-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, transparent 60%, rgba(255,153,51,0.05));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.tool-card:hover {
+  border-color: var(--saffron);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(255,153,51,0.15);
+  background: var(--card-hover);
+}
+.tool-card:hover::before { opacity: 1; }
+.tool-emoji {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.8rem;
+}
+.tool-title {
+  font-family: 'Baloo 2', cursive;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  color: var(--text);
+}
+.tool-desc { font-size: 0.85rem; color: var(--muted); line-height: 1.5; }
+.tool-badge {
+  display: inline-block;
+  background: rgba(0,230,118,0.15);
+  color: var(--green);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.2rem 0.5rem;
+  border-radius: 100px;
+  margin-top: 0.8rem;
+}
+
+/* ════ INNER PAGE COMMON ════ */
+.inner-page {
+  min-height: 100vh;
+  padding-top: 80px;
+  padding-bottom: 4rem;
+}
+.page-hero {
+  background: linear-gradient(to bottom, rgba(255,153,51,0.08), transparent);
+  border-bottom: 1px solid var(--border);
+  padding: 3rem 1.5rem 2rem;
+  text-align: center;
+}
+.page-title {
+  font-family: 'Baloo 2', cursive;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+.page-desc { color: var(--muted); font-size: 1rem; max-width: 500px; margin: 0 auto; }
+.content-wrap { max-width: 760px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+
+/* ════ CARD COMPONENTS ════ */
+.glass-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 2rem;
+}
+.result-card {
+  background: linear-gradient(135deg, var(--card) 0%, rgba(255,153,51,0.08) 100%);
+  border: 1px solid var(--saffron);
+  border-radius: 20px;
+  padding: 2rem;
+  display: none;
+  animation: resultReveal 0.5s ease;
+}
+.result-card.show { display: block; }
+@keyframes resultReveal {
+  from { opacity: 0; transform: translateY(20px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ════ FORM ELEMENTS ════ */
+.form-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.form-input {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid rgba(255,153,51,0.2);
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  color: var(--text);
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+  margin-bottom: 1.2rem;
+}
+.form-input:focus { border-color: var(--saffron); }
+.form-textarea {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid rgba(255,153,51,0.2);
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  color: var(--text);
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+  min-height: 150px;
+  resize: vertical;
+  margin-bottom: 1.2rem;
+}
+.form-textarea:focus { border-color: var(--saffron); }
+.form-select {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid rgba(255,153,51,0.2);
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  color: var(--text);
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  margin-bottom: 1.2rem;
+  cursor: pointer;
+  -webkit-appearance: none;
+}
+.btn-action {
+  background: linear-gradient(135deg, var(--saffron), #FF6600);
+  color: #fff;
+  font-family: 'Baloo 2', cursive;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.85rem 2rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(255,153,51,0.3);
+}
+.btn-action:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(255,153,51,0.5); }
+.btn-action:active { transform: translateY(0); }
+.btn-secondary {
+  background: transparent;
+  color: var(--electric);
+  font-family: 'Baloo 2', cursive;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--electric);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 0.5rem;
+}
+.btn-secondary:hover { background: rgba(0,229,255,0.1); }
+.btn-whatsapp {
+  background: #25D366;
+  color: #fff;
+  font-family: 'Baloo 2', cursive;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+.btn-whatsapp:hover { background: #1ea355; transform: translateY(-2px); }
+
+/* ════ QUIZ ════ */
+.quiz-question {
+  font-family: 'Baloo 2', cursive;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  line-height: 1.4;
+}
+.quiz-options { display: flex; flex-direction: column; gap: 0.7rem; margin-bottom: 1.5rem; }
+.quiz-option {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.95rem;
+  text-align: left;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.quiz-option:hover { border-color: var(--saffron); background: rgba(255,153,51,0.08); color: var(--saffron); }
+.quiz-option.selected { border-color: var(--saffron); background: rgba(255,153,51,0.12); color: var(--saffron); }
+.quiz-progress {
+  height: 4px;
+  background: var(--surface);
+  border-radius: 2px;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+.quiz-progress-fill {
+  height: 100%;
+  background: linear-gradient(to right, var(--saffron), var(--electric));
+  transition: width 0.4s ease;
+  border-radius: 2px;
+}
+
+/* ════ RANGE INPUT ════ */
+input[type="range"] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--surface);
+  outline: none;
+  margin: 0.5rem 0 1.5rem;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--saffron);
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(255,153,51,0.5);
+}
+
+/* ════ NUMBER INPUT ════ */
+input[type="number"] {
+  background: var(--surface);
+  border: 1px solid rgba(255,153,51,0.2);
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  color: var(--text);
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+  margin-bottom: 0.5rem;
+}
+input[type="number"]:focus { border-color: var(--saffron); }
+
+/* ════ RESULT DISPLAYS ════ */
+.result-emoji { font-size: 4rem; text-align: center; display: block; margin-bottom: 0.5rem; }
+.result-title {
+  font-family: 'Baloo 2', cursive;
+  font-size: 1.6rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: var(--saffron);
+}
+.result-text { text-align: center; color: var(--muted); line-height: 1.7; font-size: 0.95rem; }
+.result-actions {
+  display: flex;
+  gap: 0.7rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+/* ════ WEALTH RESULT ════ */
+.wealth-bar-wrap { margin: 1rem 0; }
+.wealth-bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0.3rem;
+}
+.wealth-bar-bg { height: 20px; background: var(--surface); border-radius: 10px; overflow: hidden; }
+.wealth-bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  background: linear-gradient(to right, var(--saffron), var(--gold));
+  transition: width 1s ease;
+}
+.wealth-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.wealth-item {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+.wealth-year { font-size: 0.75rem; color: var(--muted); margin-bottom: 0.3rem; }
+.wealth-amount {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.9rem;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* ════ EXPENSE CATEGORIES ════ */
+.expense-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+.expense-item label { font-size: 0.8rem; color: var(--muted); display: block; margin-bottom: 0.3rem; }
+.expense-item input { width: 100%; margin-bottom: 0; }
+
+/* ════ STARTUP CARDS ════ */
+.startup-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.3rem;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+.startup-card:hover { border-color: var(--electric); }
+.startup-card-title {
+  font-family: 'Baloo 2', cursive;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--electric);
+  margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.startup-card-desc { font-size: 0.85rem; color: var(--muted); line-height: 1.5; }
+.startup-tag {
+  display: inline-block;
+  background: rgba(0,229,255,0.1);
+  color: var(--electric);
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 100px;
+  margin-top: 0.5rem;
+  margin-right: 0.3rem;
+}
+
+/* ════ CAPTION OUTPUT ════ */
+.caption-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.caption-item:hover { border-color: var(--saffron); }
+.caption-copy {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  font-size: 0.7rem;
+  color: var(--muted);
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+.caption-copy:hover { color: var(--saffron); border-color: var(--saffron); }
+.hashtags {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--electric);
+  margin-top: 0.4rem;
+  display: block;
+}
+
+/* ════ RESUME ════ */
+.resume-suggestion {
+  background: var(--surface);
+  border-left: 3px solid var(--green);
+  border-radius: 0 12px 12px 0;
+  padding: 0.8rem 1rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+.resume-suggestion-label {
+  font-size: 0.7rem;
+  color: var(--green);
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+}
+
+/* ════ ADDICTION METER ════ */
+.meter-wrap { padding: 1.5rem 0; }
+.meter-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+.meter-track {
+  height: 30px;
+  background: var(--surface);
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+}
+.meter-fill {
+  height: 100%;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  padding-left: 1rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--deep);
+  transition: width 1.2s cubic-bezier(0.17, 0.67, 0.35, 0.95);
+}
+
+/* ════ BLOG PAGE ════ */
+.blog-hero {
+  background: linear-gradient(135deg, rgba(0,229,255,0.05), rgba(255,153,51,0.05));
+  border-bottom: 1px solid var(--border);
+  padding: 3rem 1.5rem 2rem;
+}
+.blog-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+.blog-content h1 {
+  font-family: 'Baloo 2', cursive;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 900;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+.blog-content h2 {
+  font-family: 'Baloo 2', cursive;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 2.5rem 0 1rem;
+  color: var(--saffron);
+}
+.blog-content h3 {
+  font-family: 'Baloo 2', cursive;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 1.5rem 0 0.7rem;
+  color: var(--electric);
+}
+.blog-content p { color: #C0C0D0; line-height: 1.8; margin-bottom: 1rem; font-size: 0.97rem; }
+.blog-content ul, .blog-content ol { padding-left: 1.5rem; margin-bottom: 1rem; color: #C0C0D0; }
+.blog-content li { margin-bottom: 0.5rem; line-height: 1.7; font-size: 0.95rem; }
+.blog-content strong { color: var(--saffron); }
+.blog-meta {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-bottom: 2rem;
+}
+.blog-tag {
+  background: rgba(255,153,51,0.1);
+  color: var(--saffron);
+  padding: 0.2rem 0.6rem;
+  border-radius: 100px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.answer-box {
+  background: rgba(0,229,255,0.05);
+  border: 1px solid rgba(0,229,255,0.2);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  margin: 1.5rem 0;
+}
+.answer-box-label {
+  font-size: 0.7rem;
+  color: var(--electric);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+.faq-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.2rem;
+  margin-bottom: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.faq-item:hover { border-color: var(--saffron); }
+.faq-q {
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+}
+.faq-a {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 0.7rem;
+  line-height: 1.6;
+  display: none;
+}
+.faq-item.open .faq-a { display: block; }
+.toc {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+}
+.toc-title {
+  font-family: 'Baloo 2', cursive;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color: var(--saffron);
+}
+.toc a {
+  display: block;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid rgba(255,153,51,0.08);
+  transition: color 0.2s ease;
+}
+.toc a:hover { color: var(--saffron); }
+
+/* ════ ADSENSE PLACEHOLDER ════ */
+.ad-slot {
+  background: var(--card);
+  border: 1px dashed rgba(255,153,51,0.2);
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  margin: 1.5rem 0;
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 0.75rem;
+  overflow: hidden;
+}
+.ad-slot ins { display: block !important; }
+
+/* ════ FOOTER ════ */
+footer {
+  background: var(--card);
+  border-top: 1px solid var(--border);
+  padding: 3rem 1.5rem 2rem;
+}
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 2rem;
+}
+.footer-brand h3 {
+  font-family: 'Baloo 2', cursive;
+  font-size: 1.5rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--saffron), var(--gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+}
+.footer-brand p { color: var(--muted); font-size: 0.85rem; line-height: 1.6; }
+.footer-col h4 { font-family: 'Baloo 2', cursive; font-weight: 700; margin-bottom: 0.8rem; color: var(--saffron); font-size: 0.9rem; }
+.footer-col a, .footer-col span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.82rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  text-decoration: none;
+}
+.footer-col a:hover, .footer-col span:hover { color: var(--saffron); }
+.footer-bottom {
+  max-width: 1200px;
+  margin: 2rem auto 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.footer-bottom p { color: var(--muted); font-size: 0.78rem; }
+
+/* ════ UTILITY ════ */
+.divider { height: 1px; background: var(--border); margin: 1.5rem 0; }
+.text-saffron { color: var(--saffron); }
+.text-electric { color: var(--electric); }
+.text-gold { color: var(--gold); }
+.text-green { color: var(--green); }
+.text-rose { color: var(--rose); }
+.glow-text {
+  text-shadow: 0 0 20px rgba(255,153,51,0.5);
+}
+.counter {
+  font-family: 'Space Mono', monospace;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--saffron);
+}
+
+/* ════ ANIMATIONS ════ */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(255,153,51,0.2); }
+  50% { box-shadow: 0 0 40px rgba(255,153,51,0.5); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.shimmer-text {
+  background: linear-gradient(90deg, var(--saffron), var(--gold), var(--electric), var(--saffron));
+  background-size: 300% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+.typing-cursor::after {
+  content: '|';
+  animation: blink 0.7s step-end infinite;
+  color: var(--saffron);
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* ════ ROAST TOGGLE ════ */
+.toggle-group {
+  display: flex;
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 4px;
+  margin-bottom: 1.5rem;
+  gap: 4px;
+}
+.toggle-btn {
+  flex: 1;
+  padding: 0.7rem;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  font-family: 'Baloo 2', cursive;
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: all 0.2s ease;
+  background: transparent;
+  color: var(--muted);
+}
+.toggle-btn.active {
+  background: linear-gradient(135deg, var(--saffron), #FF6600);
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(255,153,51,0.3);
+}
+
+/* ════ SCORE DISPLAY ════ */
+.score-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: conic-gradient(var(--saffron) var(--score-pct, 0%), var(--surface) 0%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  position: relative;
+}
+.score-circle::before {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  border-radius: 50%;
+  background: var(--card);
+}
+.score-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+.score-num {
+  font-family: 'Space Mono', monospace;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--saffron);
+  display: block;
+}
+.score-pct { font-size: 0.75rem; color: var(--muted); }
+
+/* ════ RESPONSIVE ════ */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+  .wealth-grid { grid-template-columns: 1fr; }
+  .expense-grid { grid-template-columns: 1fr; }
+  .tools-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .footer-inner { grid-template-columns: 1fr; }
+}
+
+/* ════ PAGE TRANSITION ════ */
+.page-enter {
+  animation: pageIn 0.35s ease forwards;
+}
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════ -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <span class="nav-logo" onclick="showPage('home')">🔥 SceneKyaHai</span>
+    <div class="nav-links" id="navLinks">
+      <button class="nav-link" onclick="showPage('home')">Home</button>
+      <button class="nav-link" onclick="showPage('roast')">🎤 Roast</button>
+      <button class="nav-link" onclick="showPage('career')">🧠 Career</button>
+      <button class="nav-link" onclick="showPage('wealth')">💸 Wealth</button>
+      <button class="nav-link" onclick="showPage('expense')">📉 Expense</button>
+      <button class="nav-link" onclick="showPage('redflag')">❤️ RedFlag</button>
+      <button class="nav-link" onclick="showPage('resume')">🤖 Resume</button>
+      <button class="nav-link" onclick="showPage('startup')">🎯 Startup</button>
+      <button class="nav-link" onclick="showPage('addiction')">🧪 Addiction</button>
+      <button class="nav-link" onclick="showPage('caption')">🎥 Captions</button>
+      <button class="nav-link" onclick="showPage('personality')">😈 Personality</button>
+      <button class="nav-link" onclick="showPage('blog')">📖 Blog</button>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <span class="mobile-link" onclick="showPage('home');toggleMobile()">🏠 Home</span>
+  <span class="mobile-link" onclick="showPage('roast');toggleMobile()">🎤 AI Roast Generator</span>
+  <span class="mobile-link" onclick="showPage('career');toggleMobile()">🧠 Career Quiz</span>
+  <span class="mobile-link" onclick="showPage('wealth');toggleMobile()">💸 Wealth Calculator</span>
+  <span class="mobile-link" onclick="showPage('expense');toggleMobile()">📉 Expense Reality Check</span>
+  <span class="mobile-link" onclick="showPage('redflag');toggleMobile()">❤️ Red Flag / Green Flag</span>
+  <span class="mobile-link" onclick="showPage('resume');toggleMobile()">🤖 AI Resume Improver</span>
+  <span class="mobile-link" onclick="showPage('startup');toggleMobile()">🎯 Startup Idea Generator</span>
+  <span class="mobile-link" onclick="showPage('addiction');toggleMobile()">🧪 Phone Addiction Test</span>
+  <span class="mobile-link" onclick="showPage('caption');toggleMobile()">🎥 Caption Generator</span>
+  <span class="mobile-link" onclick="showPage('personality');toggleMobile()">😈 Hidden Personality</span>
+  <span class="mobile-link" onclick="showPage('blog');toggleMobile()">📖 Blog</span>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: HOME
+══════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="parallax-orb orb1" id="orb1"></div>
+    <div class="parallax-orb orb2" id="orb2"></div>
+    <div class="parallax-orb orb3" id="orb3"></div>
+
+    <!-- SVG Mandala Background -->
+    <svg class="mandala" style="width:600px;top:-200px;right:-150px;opacity:0.06" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="200" cy="200" r="180" fill="none" stroke="#FF9933" stroke-width="1"/>
+      <circle cx="200" cy="200" r="140" fill="none" stroke="#FF9933" stroke-width="0.5"/>
+      <circle cx="200" cy="200" r="100" fill="none" stroke="#FF9933" stroke-width="1"/>
+      <circle cx="200" cy="200" r="60" fill="none" stroke="#FF9933" stroke-width="0.5"/>
+      <line x1="200" y1="20" x2="200" y2="380" stroke="#FF9933" stroke-width="0.3"/>
+      <line x1="20" y1="200" x2="380" y2="200" stroke="#FF9933" stroke-width="0.3"/>
+      <line x1="73" y1="73" x2="327" y2="327" stroke="#FF9933" stroke-width="0.3"/>
+      <line x1="327" y1="73" x2="73" y2="327" stroke="#FF9933" stroke-width="0.3"/>
+      <polygon points="200,50 350,287 50,287" fill="none" stroke="#FF9933" stroke-width="0.5"/>
+      <polygon points="200,350 50,113 350,113" fill="none" stroke="#FF9933" stroke-width="0.5"/>
+    </svg>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>🇮🇳</span> <span>India Ka #1 Vibe Check Platform</span>
+      </div>
+      <h1 class="hero-title">Scene Kya Hai?</h1>
+      <p class="hero-sub">India's most viral AI tools — Get roasted, check your career, calculate your wealth, find red flags & more. 100% Desi, 100% Free.</p>
+      <div class="hero-cta">
+        <button class="btn-primary" onclick="showPage('roast')">🔥 Get Roasted</button>
+        <button class="btn-ghost" onclick="document.getElementById('tools-section').scrollIntoView({behavior:'smooth'})">Explore Tools ↓</button>
+      </div>
+    </div>
+    <div class="scroll-indicator">Scroll</div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats-strip">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Viral Tools</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">∞</div>
+        <div class="stat-label">Roasts Ready</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">0</div>
+        <div class="stat-label">Login Required</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Desi Content</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AdSense Slot Top -->
+  <div style="max-width:900px;margin:0 auto;padding:1rem 1.5rem 0;">
+    <div class="ad-slot">
+      <!-- AdSense Unit: Replace with actual ad code -->
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX"
+           data-ad-slot="1234567890"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </div>
+
+  <!-- Tools Grid -->
+  <div id="tools-section" class="section">
+    <div class="section-tag">🛠️ All Tools</div>
+    <h2 class="section-title">Kya Chahiye Aapko? 🤔</h2>
+    <p class="section-sub">10 desi tools – from roasts to career advice. All free, all fire.</p>
+
+    <div class="tools-grid">
+      <div class="tool-card fade-up" onclick="showPage('roast')">
+        <span class="tool-emoji">🎤</span>
+        <div class="tool-title">AI Roast / Compliment Generator</div>
+        <div class="tool-desc">Get savage roasted or wholesome compliment. Share on WhatsApp instantly!</div>
+        <span class="tool-badge">🔥 Most Viral</span>
+      </div>
+      <div class="tool-card fade-up" onclick="showPage('career')">
+        <span class="tool-emoji">🧠</span>
+        <div class="tool-title">"What Career Fits You?" Quiz</div>
+        <div class="tool-desc">Govt Job vs Startup vs Freelancing vs Corporate – find your destiny!</div>
+        <span class="tool-badge">🎓 For Students</span>
+      </div>
+      <div class="tool-card fade-up" onclick="showPage('wealth')">
+        <span class="tool-emoji">💸</span>
+        <div class="tool-title">"How Rich Will You Be?" Calculator</div>
+        <div class="tool-desc">Enter your age & salary. See your dramatic future wealth projection!</div>
+        <span class="tool-badge">💰 Eye-Opener</span>
+      </div>
+      <div class="tool-card fade-up" onclick="showPage('expense')">
+        <span class="tool-emoji">📉</span>
+        <div class="tool-title">Daily Expense Reality Checker</div>
+        <div class="tool-desc">Chai, Swiggy, Netflix... see how much you're ACTUALLY wasting yearly 😭</div>
+        <span class="tool-badge">😳 Shocking</span>
+      </div>
+      <div class="tool-card fade-up" onclick="showPage('redflag')">
+        <span class="tool-emoji">🚩</span>
+        <div class="tool-title">Red Flag / Green Flag Test</div>
+        <div class="tool-desc">Are you a walking red flag or marriage material? Based on your habits!</div>
+        <span class="tool-badge">❤️ Share This</span>
+      </div>
+      <div class="tool-card fade-up" onclick="showPage('resume')">
+        <span class="tool-emoji">🤖</span>
+        <div class="tool-title">AI Resume Improver</div>
+        <div class="tool-desc">Paste your resume → get ATS-friendly, better-worded suggestions instantly!</div>
+        <span class="tool-badge">💼 Career</span>
+      </div>
+      <div class="tool-card fade-up" onclick="showPage('startup')">
+        <span class="tool-emoji">🎯</span>
+        <div class="tool-title">Startup Idea Generator</div>
+        <div class="tool-desc">Input your skills & budget → get hyper-local Indian startup ideas!</div>
+        <span class="tool-badge">🚀 Entrepreneur</span>
+      </div>
+      <div class="tool-card fade-up" onclick="showPage('addiction')">
+        <span class="tool-emoji">🧪</span>
+        <div class="tool-title">Phone Addiction Test</div>
+        <div class="tool-desc">How addicted are you to your phone? Find your addiction % with funny warnings!</div>
+        <span class="tool-badge">📱 Relatable</span>
+      </div>
+      <div class="tool-card fade-up" onclick="showPage('caption')">
+        <span class="tool-emoji">🎥</span>
+        <div class="tool-title">Viral Caption Generator</div>
+        <div class="tool-desc">Get fire captions + hashtags for your Reels & Shorts. Gym, breakup, money & more!</div>
+        <span class="tool-badge">📸 Creators</span>
+      </div>
+      <div class="tool-card fade-up" onclick="showPage('personality')">
+        <span class="tool-emoji">😈</span>
+        <div class="tool-title">Hidden Personality Analyzer</div>
+        <div class="tool-desc">Answer weird questions → get a deep, personal-feeling personality reveal!</div>
+        <span class="tool-badge">🔮 Mysterious</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Strip -->
+  <div style="background:linear-gradient(135deg,rgba(255,153,51,0.08),rgba(0,229,255,0.05));border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:4rem 1.5rem;text-align:center;">
+    <h2 style="font-family:'Baloo 2',cursive;font-size:clamp(1.5rem,4vw,2.5rem);font-weight:900;margin-bottom:0.8rem;">Ready for Your Vibe Check? 🔥</h2>
+    <p style="color:var(--muted);margin-bottom:1.8rem;">Start with the roast generator – most people can't handle it 😂</p>
+    <button class="btn-primary" onclick="showPage('roast')">🎤 Try AI Roast Generator</button>
+  </div>
+
+  <!-- AdSense Slot Bottom -->
+  <div style="max-width:900px;margin:0 auto;padding:1.5rem;">
+    <div class="ad-slot">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX"
+           data-ad-slot="0987654321"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: ROAST GENERATOR
+══════════════════════════════════════════ -->
+<div id="page-roast" class="page inner-page">
+  <div class="page-hero">
+    <div class="section-tag">🎤 Tool #1</div>
+    <h1 class="page-title">AI Roast / Compliment Generator</h1>
+    <p class="page-desc">Get savage roasted OR wholesomely praised. Enter your name and brace yourself! 😂</p>
+  </div>
+  <div class="content-wrap">
+    <!-- AdSense -->
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div class="glass-card">
+      <div class="toggle-group">
+        <button class="toggle-btn active" id="roastToggle" onclick="setMode('roast')">🔥 Savage Roast</button>
+        <button class="toggle-btn" id="complimentToggle" onclick="setMode('compliment')">💚 Wholesome Compliment</button>
+      </div>
+      <label class="form-label">Your Name (Required, no escape!)</label>
+      <input type="text" class="form-input" id="roastName" placeholder="Enter naam here... (e.g. Rahul, Priya, Raju)" maxlength="30" />
+      <label class="form-label">Vibe Level</label>
+      <select class="form-select" id="roastLevel">
+        <option value="mild">😅 Mild – Thoda sa hi</option>
+        <option value="medium" selected>😂 Medium – Achha khaasa</option>
+        <option value="savage">💀 Savage – Full send kar!</option>
+      </select>
+      <button class="btn-action" onclick="generateRoast()">🎤 Generate!</button>
+    </div>
+
+    <div id="roastResult" class="result-card" style="margin-top:1.5rem;">
+      <span id="roastEmoji" class="result-emoji">🔥</span>
+      <div id="roastText" class="result-text" style="font-size:1.1rem;font-weight:500;color:var(--text);"></div>
+      <div class="result-actions" id="roastActions">
+        <button class="btn-action" style="width:auto;padding:0.7rem 1.5rem;" onclick="generateRoast()">🔄 Another One</button>
+        <button class="btn-whatsapp" id="waShareBtn">📱 WhatsApp करें</button>
+        <button class="btn-secondary" onclick="copyRoast()">📋 Copy</button>
+      </div>
+    </div>
+    <!-- AdSense -->
+    <div class="ad-slot" style="margin-top:2rem;">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: CAREER QUIZ
+══════════════════════════════════════════ -->
+<div id="page-career" class="page inner-page">
+  <div class="page-hero">
+    <div class="section-tag">🧠 Tool #2</div>
+    <h1 class="page-title">What Career Fits You?</h1>
+    <p class="page-desc">Govt job vs Startup vs Freelancing vs Corporate – answer 8 questions to find your true calling!</p>
+  </div>
+  <div class="content-wrap">
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="3333333333" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div class="glass-card" id="careerQuizWrap">
+      <div class="quiz-progress"><div class="quiz-progress-fill" id="careerProgress" style="width:0%"></div></div>
+      <div id="careerQuestionNum" style="font-size:0.8rem;color:var(--muted);margin-bottom:0.5rem;">Question 1 of 8</div>
+      <div class="quiz-question" id="careerQ"></div>
+      <div class="quiz-options" id="careerOptions"></div>
+      <button class="btn-action" id="careerNextBtn" onclick="careerNext()" style="display:none;">Aage Badho →</button>
+    </div>
+    <div id="careerResult" class="result-card" style="margin-top:1.5rem;">
+      <span id="careerEmoji" class="result-emoji"></span>
+      <div id="careerTitle" class="result-title"></div>
+      <div id="careerDesc" class="result-text"></div>
+      <div id="careerMeme" style="background:var(--surface);border-radius:12px;padding:1rem;margin-top:1rem;font-size:0.9rem;color:var(--muted);font-style:italic;text-align:center;"></div>
+      <div class="result-actions">
+        <button class="btn-action" style="width:auto;padding:0.7rem 1.5rem;" onclick="restartCareerQuiz()">🔄 Phirse Try Karo</button>
+        <button class="btn-whatsapp" onclick="shareCareer()">📱 Share on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: WEALTH CALCULATOR
+══════════════════════════════════════════ -->
+<div id="page-wealth" class="page inner-page">
+  <div class="page-hero">
+    <div class="section-tag">💸 Tool #3</div>
+    <h1 class="page-title">How Rich Will You Be? 💰</h1>
+    <p class="page-desc">Enter your details and see your dramatic future wealth projection with India percentile comparison!</p>
+  </div>
+  <div class="content-wrap">
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="4444444444" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div class="glass-card">
+      <label class="form-label">Your Age</label>
+      <input type="range" id="wealthAge" min="18" max="50" value="25" oninput="document.getElementById('wealthAgeVal').textContent=this.value" />
+      <div style="text-align:center;color:var(--saffron);font-family:'Space Mono',monospace;font-weight:700;margin-top:-1rem;margin-bottom:1.5rem;font-size:1.2rem;" id="wealthAgeVal">25 years</div>
+
+      <label class="form-label">Monthly Income (₹)</label>
+      <input type="number" class="form-input" id="wealthIncome" placeholder="e.g. 50000" value="50000" />
+
+      <label class="form-label">Monthly Savings (%)</label>
+      <input type="range" id="wealthSavings" min="0" max="60" value="20" oninput="document.getElementById('wealthSavingsVal').textContent=this.value+'%'" />
+      <div style="text-align:center;color:var(--saffron);font-family:'Space Mono',monospace;font-weight:700;margin-top:-1rem;margin-bottom:1.5rem;font-size:1.2rem;" id="wealthSavingsVal">20%</div>
+
+      <label class="form-label">Expected Annual Return (%)</label>
+      <select class="form-select" id="wealthReturn">
+        <option value="8">8% – Fixed Deposits / Conservative</option>
+        <option value="12" selected>12% – Mutual Funds / Balanced</option>
+        <option value="15">15% – Equity / Aggressive</option>
+        <option value="18">18% – Very Aggressive / High Risk</option>
+      </select>
+      <button class="btn-action" onclick="calculateWealth()">💰 Show Me The Money!</button>
+    </div>
+
+    <div id="wealthResult" class="result-card" style="margin-top:1.5rem;">
+      <div id="wealthEmoji" class="result-emoji"></div>
+      <div id="wealthHeadline" class="result-title"></div>
+      <div id="wealthPercentile" class="result-text" style="margin-bottom:1rem;"></div>
+      <div class="wealth-grid" id="wealthGrid"></div>
+      <div style="margin-top:1.5rem;" id="wealthBar"></div>
+      <div class="result-actions">
+        <button class="btn-whatsapp" onclick="shareWealth()">📱 Share on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: EXPENSE CHECKER
+══════════════════════════════════════════ -->
+<div id="page-expense" class="page inner-page">
+  <div class="page-hero">
+    <div class="section-tag">📉 Tool #4</div>
+    <h1 class="page-title">Daily Expense Reality Check 😭</h1>
+    <p class="page-desc">Enter what you spend daily. We'll show you the yearly damage. Warning: prepare for shock! 😳</p>
+  </div>
+  <div class="content-wrap">
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="5555555555" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div class="glass-card">
+      <p style="color:var(--muted);font-size:0.85rem;margin-bottom:1.2rem;">Enter daily spending (₹) for each category:</p>
+      <div class="expense-grid">
+        <div class="expense-item"><label>☕ Chai / Coffee</label><input type="number" class="form-input" id="exp_chai" placeholder="₹ daily" value="40" style="margin-bottom:0" /></div>
+        <div class="expense-item"><label>🛵 Petrol / Travel</label><input type="number" class="form-input" id="exp_petrol" placeholder="₹ daily" value="80" style="margin-bottom:0" /></div>
+        <div class="expense-item"><label>🍕 Swiggy / Zomato</label><input type="number" class="form-input" id="exp_food" placeholder="₹ daily" value="150" style="margin-bottom:0" /></div>
+        <div class="expense-item"><label>🎮 Gaming / OTT</label><input type="number" class="form-input" id="exp_ott" placeholder="₹ daily" value="30" style="margin-bottom:0" /></div>
+        <div class="expense-item"><label>🛍️ Online Shopping</label><input type="number" class="form-input" id="exp_shop" placeholder="₹ daily" value="100" style="margin-bottom:0" /></div>
+        <div class="expense-item"><label>🍺 Going Out</label><input type="number" class="form-input" id="exp_out" placeholder="₹ daily" value="100" style="margin-bottom:0" /></div>
+        <div class="expense-item"><label>📱 Mobile / Internet</label><input type="number" class="form-input" id="exp_mob" placeholder="₹ daily" value="17" style="margin-bottom:0" /></div>
+        <div class="expense-item"><label>🎲 Other</label><input type="number" class="form-input" id="exp_other" placeholder="₹ daily" value="50" style="margin-bottom:0" /></div>
+      </div>
+      <br/>
+      <button class="btn-action" onclick="checkExpense()">💣 Show Me The Truth!</button>
+    </div>
+
+    <div id="expenseResult" class="result-card" style="margin-top:1.5rem;">
+      <span id="expenseEmoji" class="result-emoji"></span>
+      <div id="expenseTitle" class="result-title"></div>
+      <div id="expenseBreakdown" style="margin:1rem 0;"></div>
+      <div id="expenseInsight" class="result-text"></div>
+      <div class="result-actions">
+        <button class="btn-whatsapp" onclick="shareExpense()">📱 Share on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: RED FLAG TEST
+══════════════════════════════════════════ -->
+<div id="page-redflag" class="page inner-page">
+  <div class="page-hero">
+    <div class="section-tag">❤️ Tool #5</div>
+    <h1 class="page-title">Red Flag / Green Flag Test</h1>
+    <p class="page-desc">Based on your daily habits, are you a 🚩 walking disaster or 💚 marriage material?</p>
+  </div>
+  <div class="content-wrap">
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="6666666666" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div class="glass-card" id="redFlagQuizWrap">
+      <div class="quiz-progress"><div class="quiz-progress-fill" id="rfProgress" style="width:0%"></div></div>
+      <div id="rfQuestionNum" style="font-size:0.8rem;color:var(--muted);margin-bottom:0.5rem;">Habit 1 of 10</div>
+      <div class="quiz-question" id="rfQ"></div>
+      <div class="quiz-options" id="rfOptions"></div>
+    </div>
+    <div id="rfResult" class="result-card" style="margin-top:1.5rem;">
+      <span id="rfEmoji" class="result-emoji"></span>
+      <div id="rfTitle" class="result-title"></div>
+      <div id="rfScore" style="text-align:center;font-family:'Space Mono',monospace;font-size:1.1rem;margin-bottom:0.5rem;"></div>
+      <div id="rfDesc" class="result-text"></div>
+      <div class="result-actions">
+        <button class="btn-action" style="width:auto;padding:0.7rem 1.5rem;" onclick="restartRFQuiz()">🔄 Retry</button>
+        <button class="btn-whatsapp" onclick="shareRF()">📱 Share on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: RESUME IMPROVER
+══════════════════════════════════════════ -->
+<div id="page-resume" class="page inner-page">
+  <div class="page-hero">
+    <div class="section-tag">🤖 Tool #6</div>
+    <h1 class="page-title">AI Resume Improver</h1>
+    <p class="page-desc">Paste your resume text → get ATS-friendly, powerful improvements instantly!</p>
+  </div>
+  <div class="content-wrap">
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="7777777777" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div class="glass-card">
+      <label class="form-label">Paste Your Resume / Experience Points</label>
+      <textarea class="form-textarea" id="resumeInput" placeholder="Example:&#10;- Worked on website projects&#10;- Did social media marketing&#10;- Managed team of people&#10;- Responsible for sales targets&#10;&#10;Or paste your full resume text here..."></textarea>
+      <label class="form-label">Target Role</label>
+      <select class="form-select" id="resumeRole">
+        <option value="tech">💻 Software Developer / IT</option>
+        <option value="marketing">📢 Marketing / Digital</option>
+        <option value="management">👔 Management / Business</option>
+        <option value="finance">💰 Finance / Accounting</option>
+        <option value="design">🎨 Design / Creative</option>
+        <option value="fresher">🎓 Fresher / Entry Level</option>
+      </select>
+      <button class="btn-action" onclick="improveResume()">🤖 Improve My Resume!</button>
+    </div>
+
+    <div id="resumeResult" style="display:none;margin-top:1.5rem;">
+      <h3 style="font-family:'Baloo 2',cursive;font-size:1.2rem;font-weight:700;color:var(--electric);margin-bottom:1rem;">✅ ATS-Friendly Improvements</h3>
+      <div id="resumeSuggestions"></div>
+      <div class="glass-card" style="margin-top:1rem;border-color:rgba(0,230,118,0.3);">
+        <h4 style="font-family:'Baloo 2',cursive;font-weight:700;color:var(--green);margin-bottom:0.8rem;">🎯 ATS Keywords to Add</h4>
+        <div id="resumeKeywords" style="display:flex;flex-wrap:wrap;gap:0.5rem;"></div>
+      </div>
+      <div class="glass-card" style="margin-top:1rem;border-color:rgba(255,215,0,0.3);">
+        <h4 style="font-family:'Baloo 2',cursive;font-weight:700;color:var(--gold);margin-bottom:0.8rem;">💡 Pro Tips for Your Resume</h4>
+        <div id="resumeTips"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: STARTUP IDEAS
+══════════════════════════════════════════ -->
+<div id="page-startup" class="page inner-page">
+  <div class="page-hero">
+    <div class="section-tag">🎯 Tool #7</div>
+    <h1 class="page-title">Startup Idea Generator 🚀</h1>
+    <p class="page-desc">Enter your budget & skills → get 3 hyper-local Indian startup ideas customized for you!</p>
+  </div>
+  <div class="content-wrap">
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="8888888888" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div class="glass-card">
+      <label class="form-label">Budget Range</label>
+      <select class="form-select" id="startupBudget">
+        <option value="zero">🤲 Zero Budget – Jugaad mode!</option>
+        <option value="low">💵 ₹5,000 – ₹50,000</option>
+        <option value="medium">💴 ₹50,000 – ₹5 Lakh</option>
+        <option value="high">💰 ₹5 Lakh+ </option>
+      </select>
+      <label class="form-label">Your Skills (select all that apply)</label>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:0.5rem;margin-bottom:1.5rem;">
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;"><input type="checkbox" id="sk_tech" style="accent-color:var(--saffron);" /> 💻 Coding/Tech</label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;"><input type="checkbox" id="sk_design" style="accent-color:var(--saffron);" /> 🎨 Design</label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;"><input type="checkbox" id="sk_social" style="accent-color:var(--saffron);" /> 📱 Social Media</label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;"><input type="checkbox" id="sk_teach" style="accent-color:var(--saffron);" /> 📚 Teaching</label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;"><input type="checkbox" id="sk_cook" style="accent-color:var(--saffron);" /> 🍳 Cooking</label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;"><input type="checkbox" id="sk_sales" style="accent-color:var(--saffron);" /> 💬 Sales/Marketing</label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;"><input type="checkbox" id="sk_photo" style="accent-color:var(--saffron);" /> 📷 Photography</label>
+        <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;"><input type="checkbox" id="sk_write" style="accent-color:var(--saffron);" /> ✍️ Writing</label>
+      </div>
+      <label class="form-label">Your City Type</label>
+      <select class="form-select" id="startupCity">
+        <option value="metro">🏙️ Metro – Mumbai/Delhi/Bangalore</option>
+        <option value="tier2">🌆 Tier-2 City – Pune/Jaipur/Lucknow</option>
+        <option value="tier3">🏘️ Tier-3 / Small Town</option>
+        <option value="rural">🌾 Rural / Village</option>
+      </select>
+      <button class="btn-action" onclick="generateStartup()">🚀 Generate My Startup Ideas!</button>
+    </div>
+
+    <div id="startupResult" style="display:none;margin-top:1.5rem;">
+      <h3 style="font-family:'Baloo 2',cursive;font-size:1.2rem;font-weight:700;color:var(--saffron);margin-bottom:1rem;">🔥 Your 3 Startup Ideas</h3>
+      <div id="startupCards"></div>
+      <div class="result-actions" style="display:flex;gap:0.7rem;flex-wrap:wrap;margin-top:1rem;">
+        <button class="btn-action" style="width:auto;padding:0.7rem 1.5rem;" onclick="generateStartup()">🔄 Generate New Ideas</button>
+        <button class="btn-whatsapp" onclick="shareStartup()">📱 Share on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: PHONE ADDICTION
+══════════════════════════════════════════ -->
+<div id="page-addiction" class="page inner-page">
+  <div class="page-hero">
+    <div class="section-tag">🧪 Tool #8</div>
+    <h1 class="page-title">Phone Addiction Test 📱</h1>
+    <p class="page-desc">10 honest questions. Find your addiction % and get your diagnosis (with funny warnings 😂)</p>
+  </div>
+  <div class="content-wrap">
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="9999999999" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div class="glass-card" id="addictionQuizWrap">
+      <div class="quiz-progress"><div class="quiz-progress-fill" id="addProgress" style="width:0%"></div></div>
+      <div id="addQuestionNum" style="font-size:0.8rem;color:var(--muted);margin-bottom:0.5rem;">Question 1 of 10</div>
+      <div class="quiz-question" id="addQ"></div>
+      <div class="quiz-options" id="addOptions"></div>
+    </div>
+    <div id="addResult" class="result-card" style="margin-top:1.5rem;">
+      <span id="addEmoji" class="result-emoji"></span>
+      <div id="addTitle" class="result-title"></div>
+      <div class="meter-wrap">
+        <div class="meter-label"><span>Addiction Level</span><span id="addPctLabel">0%</span></div>
+        <div class="meter-track"><div class="meter-fill" id="addMeter" style="width:0%;background:linear-gradient(to right,var(--saffron),var(--rose));">0%</div></div>
+      </div>
+      <div id="addDesc" class="result-text"></div>
+      <div id="addWarning" style="background:rgba(255,64,129,0.08);border:1px solid rgba(255,64,129,0.3);border-radius:12px;padding:1rem;margin-top:1rem;font-size:0.85rem;color:#FFB3C6;text-align:center;"></div>
+      <div class="result-actions">
+        <button class="btn-action" style="width:auto;padding:0.7rem 1.5rem;" onclick="restartAddiction()">🔄 Retry</button>
+        <button class="btn-whatsapp" onclick="shareAddiction()">📱 Share on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: CAPTION GENERATOR
+══════════════════════════════════════════ -->
+<div id="page-caption" class="page inner-page">
+  <div class="page-hero">
+    <div class="section-tag">🎥 Tool #9</div>
+    <h1 class="page-title">Viral Caption Generator</h1>
+    <p class="page-desc">Fire captions + hashtags for your Reels, Shorts & Posts. Creators' best friend! 🔥</p>
+  </div>
+  <div class="content-wrap">
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="1011121314" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div class="glass-card">
+      <label class="form-label">Content Topic</label>
+      <select class="form-select" id="capTopic">
+        <option value="gym">💪 Gym / Fitness</option>
+        <option value="breakup">💔 Breakup / Moving On</option>
+        <option value="money">💸 Money / Hustle</option>
+        <option value="food">🍕 Food / Foodie</option>
+        <option value="travel">✈️ Travel</option>
+        <option value="success">🏆 Success / Achievement</option>
+        <option value="motivation">🔥 Motivation / Grind</option>
+        <option value="friendship">👯 Friends / Squad</option>
+        <option value="bored">😒 Bored / Monday Mood</option>
+        <option value="glow">✨ Glow Up / Self Love</option>
+      </select>
+      <label class="form-label">Caption Vibe</label>
+      <select class="form-select" id="capVibe">
+        <option value="savage">😈 Savage / Attitude</option>
+        <option value="funny">😂 Funny / Meme</option>
+        <option value="aesthetic">🌸 Aesthetic / Deep</option>
+        <option value="motivational">🚀 Motivational / Boss</option>
+        <option value="desi">🇮🇳 Desi / Hinglish</option>
+      </select>
+      <label class="form-label">Language Mix</label>
+      <select class="form-select" id="capLang">
+        <option value="hinglish">🇮🇳 Hinglish (Hindi + English)</option>
+        <option value="english">🇬🇧 Full English</option>
+        <option value="hindi">🔤 Hindi only</option>
+      </select>
+      <button class="btn-action" onclick="generateCaptions()">🔥 Generate Fire Captions!</button>
+    </div>
+
+    <div id="captionResult" style="display:none;margin-top:1.5rem;">
+      <h3 style="font-family:'Baloo 2',cursive;font-size:1.1rem;font-weight:700;color:var(--saffron);margin-bottom:0.8rem;">📸 Your Captions (tap to copy)</h3>
+      <div id="captionsList"></div>
+      <div class="result-actions" style="display:flex;gap:0.7rem;flex-wrap:wrap;margin-top:1rem;">
+        <button class="btn-action" style="width:auto;padding:0.7rem 1.5rem;" onclick="generateCaptions()">🔄 New Captions</button>
+        <button class="btn-whatsapp" onclick="shareCaptions()">📱 Share on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: PERSONALITY ANALYZER
+══════════════════════════════════════════ -->
+<div id="page-personality" class="page inner-page">
+  <div class="page-hero">
+    <div class="section-tag">😈 Tool #10</div>
+    <h1 class="page-title">Hidden Personality Analyzer</h1>
+    <p class="page-desc">Answer 8 random questions → get your deep, personal-feeling personality reveal! 🔮</p>
+  </div>
+  <div class="content-wrap">
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="1516171819" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div class="glass-card" id="personalityQuizWrap">
+      <div class="quiz-progress"><div class="quiz-progress-fill" id="perProgress" style="width:0%"></div></div>
+      <div id="perQuestionNum" style="font-size:0.8rem;color:var(--muted);margin-bottom:0.5rem;">Question 1 of 8</div>
+      <div class="quiz-question" id="perQ" style="font-size:1.15rem;line-height:1.5;"></div>
+      <div class="quiz-options" id="perOptions"></div>
+    </div>
+    <div id="perResult" class="result-card" style="margin-top:1.5rem;">
+      <span id="perEmoji" class="result-emoji"></span>
+      <div id="perTitle" class="result-title"></div>
+      <div id="perSubtitle" style="text-align:center;color:var(--electric);font-size:0.95rem;margin-bottom:0.5rem;"></div>
+      <div id="perDesc" class="result-text"></div>
+      <div id="perTraits" style="display:flex;flex-wrap:wrap;gap:0.5rem;justify-content:center;margin-top:1rem;"></div>
+      <div class="result-actions">
+        <button class="btn-action" style="width:auto;padding:0.7rem 1.5rem;" onclick="restartPersonality()">🔄 Try Again</button>
+        <button class="btn-whatsapp" onclick="sharePersonality()">📱 Share on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     PAGE: BLOG (SEO Article)
+══════════════════════════════════════════ -->
+<div id="page-blog" class="page inner-page">
+  <div class="blog-hero" style="padding-top:100px;text-align:center;">
+    <div class="section-tag">📖 Blog & Guides</div>
+    <h1 style="font-family:'Baloo 2',cursive;font-size:clamp(1.8rem,5vw,3rem);font-weight:900;margin-bottom:0.5rem;">Desi Knowledge Hub 🧠</h1>
+    <p style="color:var(--muted);max-width:500px;margin:0 auto;">SEO-optimized articles, career guides & life hacks for Indian youth.</p>
+  </div>
+
+  <div class="blog-content">
+    <div class="ad-slot">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="2021222324" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <!-- ── Article Start ── -->
+    <article itemscope itemtype="https://schema.org/Article">
+      <div class="blog-meta">
+        <span class="blog-tag">Career</span>
+        <span class="blog-tag">India</span>
+        <span>📅 Updated 2025</span>
+        <span>⏱️ 8 min read</span>
+      </div>
+
+      <h1 itemprop="headline">Best Career Options After BCA/MCA in India 2025: Govt Job vs Startup vs Freelancing</h1>
+
+      <div class="answer-box">
+        <div class="answer-box-label">⚡ Quick Answer</div>
+        <p style="margin:0;color:var(--text);font-size:0.9rem;">The best career after BCA/MCA in India depends on your risk appetite. Freelancing offers fastest income (₹30K-1L/month within 6 months), startups offer growth, and government jobs offer security. Most experts recommend starting with freelancing while preparing for higher studies or government exams.</p>
+      </div>
+
+      <div class="toc">
+        <div class="toc-title">📋 Table of Contents</div>
+        <a href="#intro">1. Introduction – The Career Dilemma of 2025</a>
+        <a href="#govt">2. Government Jobs After BCA/MCA – Is It Worth It?</a>
+        <a href="#startup">3. Startup Career – High Risk, High Reward</a>
+        <a href="#freelancing">4. Freelancing in India – The New Gold Rush</a>
+        <a href="#corporate">5. Corporate IT Jobs – Stable but Boring?</a>
+        <a href="#comparison">6. Comparison Table</a>
+        <a href="#tips">7. Pro Tips to Get Hired Faster</a>
+        <a href="#faq">8. FAQs</a>
+      </div>
+
+      <h2 id="intro">1. The Career Dilemma of Indian IT Students in 2025</h2>
+      <p>If you just finished your BCA or MCA, you're probably staring at a screen wondering: <strong>government job karo ya startup join karo ya freelancing shuru karo?</strong></p>
+      <p>The Indian job market in 2025 is both exciting and terrifying. IT jobs are available in abundance, but competition has never been higher. At the same time, <strong>freelancing has exploded</strong>, with over 15 million Indian freelancers on platforms like Upwork and Fiverr.</p>
+      <p>This guide will break down all your options so you can make a data-driven decision – not a parent-ki-baat-wali decision. 😂</p>
+
+      <div class="ad-slot">
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="2526272829" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </div>
+
+      <h2 id="govt">2. Government Jobs After BCA/MCA – Is It Still Worth It?</h2>
+      <p>The dream of <strong>sarkari naukri</strong> is alive and well. Here's what you need to know:</p>
+      <h3>Which Govt Exams Can BCA/MCA Students Appear For?</h3>
+      <ul>
+        <li><strong>SSC CGL / CPO</strong> – Technical roles, good pay, job security</li>
+        <li><strong>IBPS PO/SO (IT Officer)</strong> – Banking sector, ₹40,000-60,000 starting salary</li>
+        <li><strong>DRDO, ISRO Scientist B</strong> – For MCA specifically, highly prestigious</li>
+        <li><strong>NIC (National Informatics Centre)</strong> – Central government IT projects</li>
+        <li><strong>State Government IT Departments</strong> – Varies by state</li>
+      </ul>
+      <p><strong>Reality Check:</strong> Preparation takes 1-3 years. Average selection ratio is 1:100. But once selected, it's ₹8-15 LPA + perks + pension = <strong>financial set for life.</strong></p>
+
+      <h2 id="startup">3. Startup Career – High Risk, High Reward</h2>
+      <p>Joining an Indian startup as a fresher in 2025 can either launch your career OR waste 2 years depending on <strong>which startup you choose.</strong></p>
+      <h3>What Startups Offer</h3>
+      <ul>
+        <li>Learning 5x faster than in MNCs</li>
+        <li>Equity (ESOP) – could be worth crores if startup succeeds</li>
+        <li>₹3-8 LPA for freshers in Tier-1 startups (Bangalore, Delhi, Mumbai)</li>
+        <li>Flexible culture, no formality</li>
+      </ul>
+      <p><strong>Red Flag Alert:</strong> If a startup can't tell you its revenue or funding clearly, run. Bhaaago wahan se. 🚩</p>
+
+      <h2 id="freelancing">4. Freelancing in India 2025 – The New Gold Rush 💰</h2>
+      <p>This is where the <strong>real disruption</strong> is happening. Indian freelancers are making $1,000-$5,000/month from clients abroad while sitting in Jaipur or Nashik.</p>
+      <h3>Top Freelancing Skills in Demand (2025)</h3>
+      <ul>
+        <li><strong>Web Development</strong> (React, Next.js, MERN stack) – ₹50-200/hour</li>
+        <li><strong>AI/ML Applications</strong> – Highest demand, ₹100-500/hour</li>
+        <li><strong>Mobile App Development</strong> – Flutter, React Native</li>
+        <li><strong>UI/UX Design</strong> – Figma + development combo</li>
+        <li><strong>Content Writing + SEO</strong> – Easy entry point</li>
+      </ul>
+      <p>The key insight: <strong>Start freelancing WHILE studying or in your first job.</strong> Build portfolio on GitHub, get 2-3 clients, then scale.</p>
+
+      <h2 id="corporate">5. Corporate IT Jobs – Stable but Limiting?</h2>
+      <p>TCS, Infosys, Wipro – the Big 3 of Indian IT. They hire in bulk, provide <strong>training, and are financially stable.</strong> However:</p>
+      <ul>
+        <li>Starting salary: ₹3-5 LPA (can feel underpaid)</li>
+        <li>Growth is slow but steady – ₹8-12 LPA after 3-4 years</li>
+        <li>Work-life balance is generally better than startups</li>
+        <li>Reputation helps for abroad opportunities and higher studies</li>
+      </ul>
+
+      <h2 id="comparison">6. Head-to-Head Comparison</h2>
+      <div style="overflow-x:auto;margin:1rem 0;">
+        <table style="width:100%;border-collapse:collapse;font-size:0.85rem;">
+          <thead><tr style="background:var(--card);">
+            <th style="padding:0.8rem;text-align:left;border-bottom:1px solid var(--border);color:var(--saffron);">Factor</th>
+            <th style="padding:0.8rem;text-align:center;border-bottom:1px solid var(--border);color:var(--electric);">Govt Job</th>
+            <th style="padding:0.8rem;text-align:center;border-bottom:1px solid var(--border);color:var(--rose);">Startup</th>
+            <th style="padding:0.8rem;text-align:center;border-bottom:1px solid var(--border);color:var(--green);">Freelance</th>
+            <th style="padding:0.8rem;text-align:center;border-bottom:1px solid var(--border);color:var(--gold);">Corporate</th>
+          </tr></thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:0.8rem;color:var(--muted);">Starting Salary</td>
+              <td style="padding:0.8rem;text-align:center;">₹8-15 LPA</td>
+              <td style="padding:0.8rem;text-align:center;">₹3-8 LPA</td>
+              <td style="padding:0.8rem;text-align:center;">₹2-15 LPA*</td>
+              <td style="padding:0.8rem;text-align:center;">₹3-5 LPA</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:0.8rem;color:var(--muted);">Job Security</td>
+              <td style="padding:0.8rem;text-align:center;">⭐⭐⭐⭐⭐</td>
+              <td style="padding:0.8rem;text-align:center;">⭐⭐</td>
+              <td style="padding:0.8rem;text-align:center;">⭐⭐⭐</td>
+              <td style="padding:0.8rem;text-align:center;">⭐⭐⭐⭐</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border);">
+              <td style="padding:0.8rem;color:var(--muted);">Growth Speed</td>
+              <td style="padding:0.8rem;text-align:center;">🐢 Slow</td>
+              <td style="padding:0.8rem;text-align:center;">🚀 Fast</td>
+              <td style="padding:0.8rem;text-align:center;">⚡ Depends</td>
+              <td style="padding:0.8rem;text-align:center;">🚶 Medium</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="tips">7. Pro Tips to Get Hired Faster in 2025</h2>
+      <ul>
+        <li><strong>Build a GitHub portfolio</strong> – 5 quality projects matter more than your degree</li>
+        <li><strong>Get AWS/Google Cloud certified</strong> – Free on YouTube, adds ₹1-2 LPA instantly</li>
+        <li><strong>LinkedIn optimization</strong> – 70% of recruiters check LinkedIn before calling</li>
+        <li><strong>Learn AI tools</strong> – ChatGPT, Copilot, Claude integration skills are in HUGE demand</li>
+        <li><strong>Hackathons</strong> – Win one, get 5 interview calls. It's that simple.</li>
+      </ul>
+
+      <!-- FAQ Section with Schema -->
+      <h2 id="faq">8. Frequently Asked Questions</h2>
+      <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the highest paying career after BCA in India?","acceptedAnswer":{"@type":"Answer","text":"AI/ML development, cloud architecture, and freelancing for international clients offer the highest pay after BCA, with potential of ₹10-30 LPA within 3-4 years of experience."}},{"@type":"Question","name":"Is government job good after MCA?","acceptedAnswer":{"@type":"Answer","text":"Yes, government jobs after MCA are excellent for long-term security. DRDO Scientist B, NIC, and IBPS IT Officer are top choices offering ₹8-15 LPA plus perks."}},{"@type":"Question","name":"How much can a fresher earn from freelancing in India?","acceptedAnswer":{"@type":"Answer","text":"A fresher can earn ₹15,000-50,000/month from freelancing within the first 6 months by offering web development, content writing, or graphic design services on Upwork, Fiverr, or Internshala."}}]}
+      </script>
+
+      <div id="faq-schema">
+        <div class="faq-item" onclick="this.classList.toggle('open')">
+          <div class="faq-q">What is the highest paying career after BCA in India? <span>+</span></div>
+          <div class="faq-a">AI/ML development, cloud architecture, and freelancing for international clients offer the highest pay. Within 3-4 years of experience, you can earn ₹10-30 LPA. Key skills: Python, TensorFlow, AWS, React.</div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('open')">
+          <div class="faq-q">Is government job good after MCA? <span>+</span></div>
+          <div class="faq-a">Absolutely. DRDO Scientist B, NIC, and IBPS IT Officer are top picks. You get ₹8-15 LPA + HRA + DA + pension. Exam prep takes 1-2 years but payoff is lifelong security.</div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('open')">
+          <div class="faq-q">How much can a fresher earn from freelancing in India? <span>+</span></div>
+          <div class="faq-a">₹15,000-50,000/month within the first 6 months is realistic. Start with Upwork and Fiverr. Web development and content writing are easiest entry points. International clients pay in USD – which is 83x more than you think 😉</div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('open')">
+          <div class="faq-q">Should I do MBA after BCA/MCA? <span>+</span></div>
+          <div class="faq-a">Only if you want to move into management roles. For technical careers, certifications (AWS, Google, Microsoft) give better ROI than an MBA at ₹10-20L. IIM MBA is worth it; average MBA is debatable.</div>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('open')">
+          <div class="faq-q">Which is better for beginners – Upwork or Fiverr? <span>+</span></div>
+          <div class="faq-a">Fiverr is easier to start with as clients come to you. Upwork has higher-paying projects but more competition. Start with Fiverr, build reviews, then go to Upwork. Use both simultaneously for maximum income.</div>
+        </div>
+      </div>
+
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem;margin-top:2rem;text-align:center;">
+        <p style="font-family:'Baloo 2',cursive;font-size:1.1rem;font-weight:700;margin-bottom:0.5rem;">🎯 Not Sure Which Career Fits You?</p>
+        <p style="color:var(--muted);font-size:0.9rem;margin-bottom:1rem;">Take our 8-question career quiz and find out in 2 minutes!</p>
+        <button class="btn-primary" onclick="showPage('career')">🧠 Take Career Quiz</button>
+      </div>
+
+    </article>
+    <!-- AdSense -->
+    <div class="ad-slot" style="margin-top:2rem;">
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXXX" data-ad-slot="3031323334" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>🔥 SceneKyaHai</h3>
+      <p>India's most viral AI entertainment platform. 100% desi, 100% free. No login, no friction – just vibes.</p>
+      <p style="margin-top:0.8rem;font-size:0.75rem;color:#555566;">© 2025 SceneKyaHai. All rights reserved.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Tools</h4>
+      <span onclick="showPage('roast')">🎤 AI Roast</span>
+      <span onclick="showPage('career')">🧠 Career Quiz</span>
+      <span onclick="showPage('wealth')">💸 Wealth Calc</span>
+      <span onclick="showPage('expense')">📉 Expense Check</span>
+      <span onclick="showPage('redflag')">🚩 Red Flag Test</span>
+    </div>
+    <div class="footer-col">
+      <h4>More Tools</h4>
+      <span onclick="showPage('resume')">🤖 Resume AI</span>
+      <span onclick="showPage('startup')">🚀 Startup Ideas</span>
+      <span onclick="showPage('addiction')">📱 Addiction Test</span>
+      <span onclick="showPage('caption')">🎥 Captions</span>
+      <span onclick="showPage('personality')">😈 Personality</span>
+    </div>
+    <div class="footer-col">
+      <h4>Info</h4>
+      <span onclick="showPage('blog')">📖 Blog</span>
+      <a href="mailto:hello@scenekyahai.com">📧 Contact Us</a>
+      <span>🔒 Privacy Policy</span>
+      <span>📜 Terms of Use</span>
+      <span>💬 Advertise</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>Made with 🔥 for Bharat | Views are for entertainment only</p>
+    <p>Powered by AI × Desi Jugaad 🇮🇳</p>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════════ -->
+<script>
+/* ════ ROUTER ════ */
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const target = document.getElementById('page-' + id);
+  if (target) {
+    target.classList.add('active');
+    target.classList.add('page-enter');
+    setTimeout(() => target.classList.remove('page-enter'), 400);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+  // update hash
+  history.pushState(null, '', '#' + id);
+  initScrollAnimations();
+}
+
+window.addEventListener('popstate', () => {
+  const id = location.hash.replace('#','') || 'home';
+  showPage(id);
+});
+
+// Init on load
+window.addEventListener('load', () => {
+  const id = location.hash.replace('#','') || 'home';
+  showPage(id);
+  initParallax();
+  initScrollAnimations();
+  initCareerQuiz();
+  initRFQuiz();
+  initAddictionQuiz();
+  initPersonalityQuiz();
+});
+
+/* ════ MOBILE MENU ════ */
+function toggleMobile() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+/* ════ PARALLAX ════ */
+function initParallax() {
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    const orb1 = document.getElementById('orb1');
+    const orb2 = document.getElementById('orb2');
+    const orb3 = document.getElementById('orb3');
+    if (orb1) orb1.style.transform = `translateY(${y * 0.3}px)`;
+    if (orb2) orb2.style.transform = `translateY(${-y * 0.2}px)`;
+    if (orb3) orb3.style.transform = `translateY(${y * 0.15}px)`;
+  });
+}
+
+/* ════ SCROLL ANIMATIONS ════ */
+function initScrollAnimations() {
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+}
+
+/* ══════════════════════════════════════
+   TOOL 1: ROAST GENERATOR
+══════════════════════════════════════ */
+let roastMode = 'roast';
+
+function setMode(mode) {
+  roastMode = mode;
+  document.getElementById('roastToggle').classList.toggle('active', mode === 'roast');
+  document.getElementById('complimentToggle').classList.toggle('active', mode === 'compliment');
+}
+
+const roasts = {
+  mild: [
+    "{name} bhai, tera future dekh ke toh calculator bhi confused ho jaata hai 😅",
+    "{name}, tu itna unique hai ki Google bhi tera description dhundh nahi paata",
+    "{name} ka WiFi password strong hai, lekin uske decisions nahi 😂",
+    "Doctors say stress is bad. {name} proves they're right, just... for others.",
+    "{name}, tu itna late aata hai ki aane se pehle hi log ghar chale jaate hain 😂"
+  ],
+  medium: [
+    "{name} ko dekh ke lagta hai, Nature ne best work save karna bhool gaya 😂",
+    "{name}, tu utna useful hai jitna JIO sim bina recharge ke – signals toh deta hai, kaam kuch nahi aata",
+    "Bhai {name}, tera confidence aur teri skills ka ratio ek puzzle hai jo Einstein bhi nahi solve kar sakta",
+    "{name} ka life plan itna clear hai jitna Delhi ka sky on a Diwali night 💨",
+    "Tujhe dekh ke lagta hai, NASA ne India se talent dhundna band kar diya {name} 🚀",
+    "{name}, teri typing speed se toh ek aam ka pedh zyada productive hai 🥭",
+    "Beta {name}, tera CV aur teri skills mein itna gap hai jitna Ganges mein paani nahi"
+  ],
+  savage: [
+    "{name}, tujhe dekh ke feel hota hai ki evolution ne ek baar galti ki aur kabhi maafi nahi maangi 💀",
+    "Bhai {name}, tera IQ aur shirt ka number same hai – aur dono double digits mein nahi hain 😭",
+    "{name} ka personality test result aaya: 'Please retake test. Results too disturbing to display.' 🚨",
+    "Scientists confirm: {name} ke ideas sun ke brain cells khud suicide karne lagte hain",
+    "{name}, tera future plan sun ke even ChatGPT ne 'I cannot help with fiction this dark' bol diya",
+    "Bhai {name}, tu itna boring hai ki teri life story ko Netflix ne 'Insufficient Trauma' bola",
+    "{name}, tujhe dekh ke pata chalta hai ki log 'average' ko insult kyun maante hain 💀"
+  ]
+};
+
+const compliments = {
+  mild: [
+    "{name}, tu genuinely ek rare gem hai – logon ko pata hi nahi kitna special hai tu! 💎",
+    "Yaar {name}, teri energy room mein aate hi positive ho jaati hai ✨",
+    "{name}, teri smile dekh ke toh dushman bhi dost ban jaata hai 😊"
+  ],
+  medium: [
+    "{name}, tu woh insaan hai jis pe log blindly trust karte hain – aur galat bhi nahi hote! 💚",
+    "Bhai {name}, teri mehnat aur dedication dekh ke toh bhagwaan bhi note karte hain – keep going! 🌟",
+    "{name}, tu proof hai ki kuch log actually dono – talented aur humble – ho sakte hain 🙏",
+    "Yaar {name}, teri presence khud mein ek superpower hai – log always better feel karte hain tere saath"
+  ],
+  savage: [
+    "{name}, tu itna exceptional hai ki the universe literally had to specially design you. Koi copy nahi, koi match nahi. 👑",
+    "Bhai {name}, teri success story already likh li gayi hai – tu bas us chapter tak pahuncha nahi abhi. Keep going! 🚀",
+    "{name}, you're not just one in a million – you're one in a billion. Pure Indian engineering at its finest 🇮🇳🔥"
+  ]
+};
+
+let lastRoast = '';
+
+function generateRoast() {
+  const name = document.getElementById('roastName').value.trim() || 'Bhai';
+  const level = document.getElementById('roastLevel').value;
+  const pool = roastMode === 'roast' ? roasts[level] : compliments[level] || compliments.medium;
+  let text;
+  do {
+    text = pool[Math.floor(Math.random() * pool.length)];
+  } while (text === lastRoast && pool.length > 1);
+  lastRoast = text;
+  text = text.replace(/{name}/g, name);
+
+  const emojis = roastMode === 'roast' ? ['💀','🔥','😂','💣','🚨'] : ['💚','✨','👑','🌟','💎'];
+  document.getElementById('roastEmoji').textContent = emojis[Math.floor(Math.random() * emojis.length)];
+  document.getElementById('roastText').textContent = text;
+  document.getElementById('roastResult').classList.add('show');
+
+  const waText = encodeURIComponent(`🔥 SceneKyaHai – AI ${roastMode === 'roast' ? 'Roast' : 'Compliment'}:\n\n"${text}"\n\nApna bhi check karo: scenekyahai.com`);
+  document.getElementById('waShareBtn').onclick = () => window.open(`https://wa.me/?text=${waText}`, '_blank');
+}
+
+function copyRoast() {
+  navigator.clipboard.writeText(document.getElementById('roastText').textContent);
+  const btn = event.target;
+  btn.textContent = '✅ Copied!';
+  setTimeout(() => btn.textContent = '📋 Copy', 2000);
+}
+
+/* ══════════════════════════════════════
+   TOOL 2: CAREER QUIZ
+══════════════════════════════════════ */
+const careerQuestions = [
+  { q: "Monday subah 9 baje – kya kar raha/rahi hai tu?", opts: ["🛌 So raha/rahi hoon, bhai jannat hai", "💻 Laptop khol ke coding shuru", "📚 SSC ka chapter 3 padh raha/rahi", "📊 Email check kar raha/rahi – 47 unread"] },
+  { q: "Salary ka kya scene hai tere liye?", opts: ["🏦 Fixed monthly, tension nahi chahiye", "📈 Zyada risk, zyada return – all in!", "⚡ Variable income is fine, I'm skilled", "💼 Package > everything, CTC matters"] },
+  { q: "5 saal baad tu kya dikh raha/rahi hai?", opts: ["🏛️ Sarkari officer – badge, vehicle, power", "🦄 Startup founder – own company!", "🌍 Working from beach in Goa", "📊 VP level at MNC – corner office"] },
+  { q: "Tera boss/authority se kya rishta hai?", opts: ["👮 I respect hierarchy – sir/madam for life", "🤝 Equal footing – sir/madam sirf toh rishtedar ke liye", "👻 Boss? Main khud ka boss hoon", "📋 Fine with structure, maar mat kar"] },
+  { q: "Kaunsa situation mein tu BEST karta/karti hai?", opts: ["📖 Studying structured material daily", "💡 Building something from scratch", "🎯 Completing client projects solo", "🤝 Team meetings and strategy calls"] },
+  { q: "Risk tolerance kya hai tera?", opts: ["🛡️ Zero risk – guaranteed outcomes only", "🎲 High risk, high reward – YOLO", "⚖️ Calculated risks, portfolio approach", "📉 Moderate – stable company stock"] },
+  { q: "Weekends ko ideal life kya hai?", opts: ["😴 Rest, family, and Netflix – earned it", "🚀 Building side projects at 2am", "📱 Client calls from Manali", "🏋️ Gym, then watching industry news"] },
+  { q: "Teri biggest flex kya hogi 30 saal mein?", opts: ["👨‍👩‍👧 Government quarter, pension, zero EMI", "💰 Sold my company for 50 crore", "✈️ Work-vacation, Dubai mein tha last week", "🏢 Heading 500 employees in Fortune 500"] }
+];
+const careerResults = {
+  govt: { emoji:'🏛️', title:'Sarkari Sahib/Sahiba 👑', desc:'Tu clearly stability aur respect dono chahta/chahti hai. Govt job tere liye made hai! IBPS IT Officer, DRDO, NIC – yeh teri duniya hai. Preparation shuru kar, 2 saal mein life set!', meme:'"Beta government mein lag ja" – Tere papa were RIGHT all along 😂' },
+  startup: { emoji:'🦄', title:'Startup Rockstar 🚀', desc:'Tu chaos mein thrive karta/karti hai, risk se darta/darti nahi, aur tujhe building cheez ki thrill chahiye. Bangalore/Delhi ke startups tujhe dhundh rahe hain! ESOP le, stock double ho, maa-baap proud!', meme:'"Kya package hai?" "Abhi 6 LPA, but I have equity bro!" 😂' },
+  freelance: { emoji:'💻', title:'Freelance King/Queen 🌏', desc:'Tu independent hai, self-disciplined hai, aur clients ke saath kaam accha karta/karti hai. Upwork + Fiverr tera stage hai! ₹1L+ per month is achievable within a year. Work from anywhere!', meme:'"Kya office hai?" "Mere phone mein" 😎' },
+  corporate: { emoji:'🏢', title:'Corporate Warrior 💼', desc:'Tu structured environments mein best karta/karti hai, team dynamics enjoy karta/karti hai, aur career ladder climb karna chahta/chahti hai. TCS/Infosys se start, phir product company – classic Indian success story!', meme:'"Appraisal mein 15% hike mila!" – Tu yahin belong karta/karti hai 😄' }
+};
+
+let careerIdx = 0, careerAnswers = [];
+
+function initCareerQuiz() {
+  careerIdx = 0; careerAnswers = [];
+  renderCareerQuestion();
+}
+
+function renderCareerQuestion() {
+  const q = careerQuestions[careerIdx];
+  document.getElementById('careerQ').textContent = q.q;
+  document.getElementById('careerQuestionNum').textContent = `Question ${careerIdx+1} of ${careerQuestions.length}`;
+  document.getElementById('careerProgress').style.width = `${(careerIdx/careerQuestions.length)*100}%`;
+  const opts = document.getElementById('careerOptions');
+  opts.innerHTML = '';
+  q.opts.forEach((opt, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'quiz-option';
+    btn.textContent = opt;
+    btn.onclick = () => { careerAnswers[careerIdx] = i; showCareerResult(); };
+    opts.appendChild(btn);
+  });
+  document.getElementById('careerQuizWrap').style.display = 'block';
+  document.getElementById('careerResult').classList.remove('show');
+}
+
+function showCareerResult() {
+  careerIdx++;
+  if (careerIdx < careerQuestions.length) { renderCareerQuestion(); return; }
+  // Score: 0=govt, 1=startup, 2=freelance, 3=corporate
+  const counts = [0,0,0,0];
+  careerAnswers.forEach(a => counts[a]++);
+  const max = Math.max(...counts);
+  const types = ['govt','startup','freelance','corporate'];
+  const winner = types[counts.indexOf(max)];
+  const res = careerResults[winner];
+  document.getElementById('careerEmoji').textContent = res.emoji;
+  document.getElementById('careerTitle').textContent = res.title;
+  document.getElementById('careerDesc').textContent = res.desc;
+  document.getElementById('careerMeme').textContent = res.meme;
+  document.getElementById('careerQuizWrap').style.display = 'none';
+  document.getElementById('careerResult').classList.add('show');
+}
+
+function restartCareerQuiz() {
+  document.getElementById('careerResult').classList.remove('show');
+  initCareerQuiz();
+}
+
+function shareCareer() {
+  const title = document.getElementById('careerTitle').textContent;
+  const text = encodeURIComponent(`🧠 SceneKyaHai Career Quiz Result:\n\n${title}\n\nApna career find karo: scenekyahai.com`);
+  window.open(`https://wa.me/?text=${text}`, '_blank');
+}
+
+/* ══════════════════════════════════════
+   TOOL 3: WEALTH CALCULATOR
+══════════════════════════════════════ */
+function calculateWealth() {
+  const age = parseInt(document.getElementById('wealthAge').value);
+  const income = parseFloat(document.getElementById('wealthIncome').value) || 50000;
+  const savingsPct = parseInt(document.getElementById('wealthSavings').value) / 100;
+  const returnRate = parseFloat(document.getElementById('wealthReturn').value) / 100;
+  const monthly = income * savingsPct;
+  const targets = [35, 45, 60];
+  const amounts = targets.map(targetAge => {
+    const years = Math.max(0, targetAge - age);
+    const r = returnRate / 12;
+    const n = years * 12;
+    if (r === 0) return monthly * n;
+    return monthly * ((Math.pow(1 + r, n) - 1) / r);
+  });
+
+  const netWorth60 = amounts[2];
+  let percentile = 70, emoji, headline;
+  if (netWorth60 < 500000) { percentile = 20; emoji = '😬'; headline = 'Thoda aur mehnat karo!'; }
+  else if (netWorth60 < 2000000) { percentile = 40; emoji = '😊'; headline = 'Average Indian se better!'; }
+  else if (netWorth60 < 10000000) { percentile = 65; emoji = '💪'; headline = 'You\'ll be in India\'s top 35%!'; }
+  else if (netWorth60 < 50000000) { percentile = 85; emoji = '🔥'; headline = 'Future Crorepati confirmed! 🎊'; }
+  else { percentile = 96; emoji = '👑'; headline = 'Top 4% of India – Legend Level!'; }
+
+  document.getElementById('wealthEmoji').textContent = emoji;
+  document.getElementById('wealthHeadline').textContent = headline;
+  document.getElementById('wealthPercentile').innerHTML = `At retirement, you'll be richer than <strong class="text-saffron">${percentile}% of Indians</strong> 🇮🇳`;
+
+  const grid = document.getElementById('wealthGrid');
+  grid.innerHTML = targets.map((t,i) => `
+    <div class="wealth-item">
+      <div class="wealth-year">Age ${t}</div>
+      <div class="wealth-amount">₹${formatCrore(amounts[i])}</div>
+    </div>
+  `).join('');
+
+  const bar = document.getElementById('wealthBar');
+  bar.innerHTML = `
+    <div class="wealth-bar-wrap">
+      <div class="wealth-bar-label"><span>Your wealth vs. India average</span><span>${percentile}th percentile</span></div>
+      <div class="wealth-bar-bg"><div class="wealth-bar-fill" id="wealthBarFill" style="width:0%"></div></div>
+    </div>`;
+  document.getElementById('wealthResult').classList.add('show');
+  setTimeout(() => { const f = document.getElementById('wealthBarFill'); if(f) f.style.width = percentile + '%'; }, 100);
+}
+
+function formatCrore(n) {
+  if (n >= 10000000) return (n/10000000).toFixed(1) + ' Cr';
+  if (n >= 100000) return (n/100000).toFixed(1) + ' L';
+  return Math.round(n).toLocaleString('en-IN');
+}
+
+function shareWealth() {
+  const h = document.getElementById('wealthHeadline').textContent;
+  const text = encodeURIComponent(`💰 SceneKyaHai Wealth Calculator:\n\n"${h}"\n\nApna wealth check karo: scenekyahai.com`);
+  window.open(`https://wa.me/?text=${text}`, '_blank');
+}
+
+/* ══════════════════════════════════════
+   TOOL 4: EXPENSE CHECKER
+══════════════════════════════════════ */
+function checkExpense() {
+  const ids = ['chai','petrol','food','ott','shop','out','mob','other'];
+  const labels = ['☕ Chai/Coffee','🛵 Petrol/Travel','🍕 Food Delivery','🎮 OTT/Gaming','🛍️ Shopping','🍺 Going Out','📱 Mobile/Net','🎲 Other'];
+  let total = 0;
+  const breakdown = ids.map((id, i) => {
+    const val = parseFloat(document.getElementById('exp_' + id).value) || 0;
+    total += val;
+    return { label: labels[i], daily: val, yearly: val * 365 };
+  }).filter(x => x.daily > 0).sort((a,b) => b.daily - a.daily);
+
+  const yearly = total * 365;
+  let emoji, title, insight;
+  if (yearly < 30000) { emoji='😎'; title='Budget Champion! 🏆'; insight='Bhai tu seriously budget mein zinda hai! 80% Indians tujhse zyada waste karte hain. Keep it up!'; }
+  else if (yearly < 80000) { emoji='😊'; title='Decent Spender 👍'; insight=`Tu saal mein ₹${formatCrore(yearly)} kharch karta/karti hai. Theek hai, but ₹${formatCrore(yearly*0.3)} save kar sakte the mutual funds mein!`; }
+  else if (yearly < 150000) { emoji='😬'; title='Warning Zone! ⚠️'; insight=`Yaar ₹${formatCrore(yearly)} per year kharch ho raha hai! Isko 5 saal ki SIP mein daal deta/deti toh ₹${formatCrore(yearly*5*1.4)} banta 😱`; }
+  else { emoji='😭'; title='Bhai Ruk Ja! 🚨'; insight=`₹${formatCrore(yearly)} PER YEAR waste! Yeh paise invest karta toh 10 saal mein ₹${formatCrore(yearly*10*1.5)} hote. Swiggy ne tujhe bankrupt kar diya! 😭`; }
+
+  document.getElementById('expenseEmoji').textContent = emoji;
+  document.getElementById('expenseTitle').textContent = title;
+
+  const bd = document.getElementById('expenseBreakdown');
+  bd.innerHTML = breakdown.slice(0,4).map(b =>
+    `<div class="wealth-bar-wrap"><div class="wealth-bar-label"><span>${b.label}</span><span>₹${formatCrore(b.yearly)}/yr</span></div><div class="wealth-bar-bg"><div class="wealth-bar-fill" style="width:${Math.min(100,(b.daily/total*100).toFixed(0))}%;transition:width 1s ease;"></div></div></div>`
+  ).join('') + `<div style="text-align:center;font-family:'Space Mono',monospace;font-size:1.2rem;color:var(--rose);margin-top:1rem;font-weight:700;">Total: ₹${formatCrore(yearly)}/year 😱</div>`;
+
+  document.getElementById('expenseInsight').textContent = insight;
+  document.getElementById('expenseResult').classList.add('show');
+}
+
+function shareExpense() {
+  const total = ['chai','petrol','food','ott','shop','out','mob','other'].reduce((s,id) => s + (parseFloat(document.getElementById('exp_'+id).value)||0), 0);
+  const text = encodeURIComponent(`📉 SceneKyaHai Reality Check:\n\nMain saal mein ₹${formatCrore(total*365)} waste kar raha/rahi hoon! 😱\n\nTumhara check karo: scenekyahai.com`);
+  window.open(`https://wa.me/?text=${text}`, '_blank');
+}
+
+/* ══════════════════════════════════════
+   TOOL 5: RED FLAG / GREEN FLAG
+══════════════════════════════════════ */
+const rfQuestions = [
+  { q: "Jab koi teri baat karta/karti hai, tu kya karta/karti hai?", opts: [["👀 Poori baat sunte ho", 3], ["😏 Half sunna, half phone", 1], ["📱 Phone chalate rehna", 0], ["😴 Haan haan, theek hai", 0]] },
+  { q: "Gym / exercise kab tak ka routine hai?", opts: [["💪 Daily ya almost daily", 3], ["🤷 Week mein 2-3 baar", 2], ["😅 Sochta/Sochti hoon kabhi", 1], ["Gym? Netflix has entered", 0]] },
+  { q: "Paise manage karne ka style?", opts: [["📊 Budget banata/banati hoon, SIP hai", 3], ["💳 Month end pe dekha jaayega", 1], ["😬 Credit card is my BFF", 0], ["🤑 Kharch kar lo, baad mein dekhenge", 0]] },
+  { q: "WhatsApp seen ke baad reply kab?", opts: [["⚡ Within 30 min usually", 3], ["🕐 Jab mood ho, 2-3 ghante mein", 2], ["📆 Kabhi kabhi kal tak", 1], ["👻 Seen without replying is art", 0]] },
+  { q: "Bura lagta hai toh kya karta/karti hai?", opts: [["💬 Baat karta/karti hoon, express karta/karti hoon", 3], ["🎵 Music sunna aur time pass", 2], ["🍕 Emotional eating – my way", 1], ["💢 Sab pe gussa nikaalna", 0]] },
+  { q: "Apne past relationships ke baare mein?", opts: [["✌️ Sab theek the, sirf time tha nahi", 3], ["😕 Unse zyada galti thi", 1], ["🔥 All exes are trash – obviously", 0], ["🤐 Never been in a relationship", 2]] },
+  { q: "Future planning kab tak ki hai?", opts: [["📋 5 year plan ready hai", 3], ["🤔 Saal bhar ka soch liya", 2], ["📅 Next month ka dekh lenge", 1], ["Philosophy bhai – moment mein jiyo", 0]] },
+  { q: "Kisi ki help karne ki baat?", opts: [["🙌 Hamesha ready rehta/rehti hoon", 3], ["👍 Agar mere kaam aaye pehle", 1], ["🤷 Apna kaam apne aap karo", 0], ["😊 Usually yes, depends on mood", 2]] },
+  { q: "Cooking / household tasks?", opts: [["👨‍🍳 I cook and manage fine", 3], ["🍳 Basic khaana bana leta/leti hoon", 2], ["📦 Swiggy zindagi ka saathi", 1], ["Maa/wife ka kaam hai yeh", 0]] },
+  { q: "Log teri responsibility ke baare mein kya kehte hain?", opts: [["🌟 Reliable, always on time", 3], ["😊 Mostly reliable", 2], ["😅 Depends on his/her mood", 1], ["🌪️ Complete chaos mode", 0]] }
+];
+
+const rfResults = [
+  { min:0, max:10, emoji:'🚩🚩🚩', title:'Walking Red Flag', score:'Red Flag Score: 10/10', desc:'Bhai/behen, log teri profile se door bhaagte hain. Time for some serious self-reflection! Therapy is cool, try karo 🙏' },
+  { min:11, max:17, emoji:'🚩⚠️', title:'Mostly Red Flag', score:'Red Flag Score: 6/10', desc:'Thoda growth needed hai. Kuch good qualities hain but kuch major patterns fix karne chahiye. Awareness is step one!' },
+  { min:18, max:22, emoji:'⚠️💛', title:'Work In Progress', score:'Balanced: Neither extreme', desc:'Tu na poora red flag hai, na green. Average zindagi! But thodi growth mentality lao, better relationships milenge.' },
+  { min:23, max:27, emoji:'💚✨', title:'Green Flag Material 💚', score:'Green Flag Score: 8/10', desc:'Tu genuinely a good person hai! Responsible, communicative, and emotionally aware. Log tere saath rehna chahte hain!' },
+  { min:28, max:30, emoji:'💚💚💚', title:'Marriage Material 👑', score:'Green Flag Score: 10/10', desc:'Beta, AREY WAAAAH! Tu best kind of person hai. Responsible, emotionally mature, financially aware. Real catch hai tu! 🎊' }
+];
+
+let rfIdx=0, rfScore=0;
+function initRFQuiz() { rfIdx=0; rfScore=0; renderRFQuestion(); }
+function renderRFQuestion() {
+  const q = rfQuestions[rfIdx];
+  document.getElementById('rfQ').textContent = q.q;
+  document.getElementById('rfQuestionNum').textContent = `Habit ${rfIdx+1} of ${rfQuestions.length}`;
+  document.getElementById('rfProgress').style.width = `${(rfIdx/rfQuestions.length)*100}%`;
+  const opts = document.getElementById('rfOptions');
+  opts.innerHTML = '';
+  q.opts.forEach(([text, score]) => {
+    const btn = document.createElement('button');
+    btn.className = 'quiz-option';
+    btn.textContent = text;
+    btn.onclick = () => { rfScore += score; rfIdx++; if(rfIdx < rfQuestions.length) renderRFQuestion(); else showRFResult(); };
+    opts.appendChild(btn);
+  });
+  document.getElementById('redFlagQuizWrap').style.display='block';
+  document.getElementById('rfResult').classList.remove('show');
+}
+function showRFResult() {
+  const res = rfResults.find(r => rfScore >= r.min && rfScore <= r.max) || rfResults[2];
+  document.getElementById('rfEmoji').textContent = res.emoji;
+  document.getElementById('rfTitle').textContent = res.title;
+  document.getElementById('rfScore').textContent = res.score;
+  document.getElementById('rfDesc').textContent = res.desc;
+  document.getElementById('redFlagQuizWrap').style.display='none';
+  document.getElementById('rfResult').classList.add('show');
+}
+function restartRFQuiz() { document.getElementById('rfResult').classList.remove('show'); initRFQuiz(); }
+function shareRF() {
+  const title = document.getElementById('rfTitle').textContent;
+  const text = encodeURIComponent(`❤️ SceneKyaHai Red Flag Test:\n\nResult: ${title}\n\nApna test do: scenekyahai.com`);
+  window.open(`https://wa.me/?text=${text}`, '_blank');
+}
+
+/* ══════════════════════════════════════
+   TOOL 6: RESUME IMPROVER
+══════════════════════════════════════ */
+const resumeImprovements = {
+  tech: {
+    keywords: ['Agile', 'REST API', 'Git', 'CI/CD', 'Docker', 'AWS', 'React', 'Python', 'SQL', 'Microservices'],
+    tips: ['Add quantifiable achievements: "Improved load time by 40%" not "Made website faster"', 'Include tech stack versions (React 18, Python 3.11)', 'List open source contributions if any', 'Add GitHub profile link prominently']
+  },
+  marketing: {
+    keywords: ['SEO/SEM', 'Google Analytics', 'Meta Ads', 'Content Strategy', 'Email Marketing', 'CRO', 'A/B Testing', 'ROI'],
+    tips: ['Add campaign ROI numbers: "Generated ₹50L revenue with ₹5L spend"', 'Mention specific tools: HubSpot, Mailchimp, Semrush', 'Add social media follower growth metrics', 'Include certifications: Google Ads, Meta Blueprint']
+  },
+  management: {
+    keywords: ['P&L', 'Stakeholder Management', 'Cross-functional', 'KPI', 'OKR', 'Strategic Planning', 'Team Leadership'],
+    tips: ['Always mention team size managed', 'Add budget/revenue numbers you managed', 'Highlight cost savings or efficiency gains', 'Use power verbs: Spearheaded, Orchestrated, Transformed']
+  },
+  finance: {
+    keywords: ['Financial Modeling', 'GAAP', 'Tally', 'SAP', 'Audit', 'Tax Planning', 'GST', 'MIS Reports', 'Budgeting'],
+    tips: ['Add certifications: CA, CFA, CMA clearly at top', 'Mention portfolio/AUM size handled', 'Include compliance and regulatory experience', 'Quantify cost savings: "Reduced tax liability by ₹X"']
+  },
+  design: {
+    keywords: ['Figma', 'Adobe XD', 'User Research', 'Wireframing', 'Prototyping', 'Design Systems', 'A/B Testing', 'Accessibility'],
+    tips: ['Add portfolio link – this is MORE important than CV', 'Mention design tools and version', 'Include user metrics: "Improved conversion by 25%"', 'Note client brands you designed for']
+  },
+  fresher: {
+    keywords: ['Internship', 'Academic Projects', 'Hackathon', 'Certifications', 'Volunteer', 'Leadership', 'Problem Solving'],
+    tips: ['Lead with your best academic project with tech stack details', 'Add online certifications from Coursera, Google, LinkedIn Learning', 'Hackathon wins are GOLD – add them prominently', 'A strong GitHub > no work experience']
+  }
+};
+
+const weakWords = [
+  ['worked on', 'Developed and delivered'],
+  ['did', 'Executed'],
+  ['managed team', 'Led and mentored a team of'],
+  ['responsible for', 'Oversaw and drove'],
+  ['good communication', 'Effective cross-functional communicator'],
+  ['team player', 'Collaborative contributor in agile environments'],
+  ['hardworking', 'Consistently delivered results under tight deadlines'],
+  ['helped', 'Contributed directly to'],
+  ['made', 'Engineered / Designed / Created'],
+];
+
+function improveResume() {
+  const text = document.getElementById('resumeInput').value.trim();
+  if (!text) { alert('Kuch toh daal! Resume paste karo 😅'); return; }
+  const role = document.getElementById('resumeRole').value;
+  const data = resumeImprovements[role];
+
+  const suggestions = document.getElementById('resumeSuggestions');
+  suggestions.innerHTML = '';
+
+  // Find weak words in their text
+  let found = 0;
+  weakWords.forEach(([weak, strong]) => {
+    if (text.toLowerCase().includes(weak.toLowerCase())) {
+      found++;
+      const div = document.createElement('div');
+      div.className = 'resume-suggestion';
+      div.innerHTML = `<div class="resume-suggestion-label">⚡ Stronger Wording</div>Replace <span style="color:var(--rose);text-decoration:line-through;">"${weak}"</span> with <span style="color:var(--green);font-weight:600;">"${strong}"</span>`;
+      suggestions.appendChild(div);
+    }
+  });
+
+  if (found === 0) {
+    const div = document.createElement('div');
+    div.className = 'resume-suggestion';
+    div.innerHTML = '<div class="resume-suggestion-label">✅ Good Start!</div>Your language seems decent. Focus on adding quantifiable metrics – numbers make CVs 4x more effective!';
+    suggestions.appendChild(div);
+  }
+
+  // Add generic improvement
+  const generic = document.createElement('div');
+  generic.className = 'resume-suggestion';
+  generic.innerHTML = '<div class="resume-suggestion-label">📏 Format Check</div>Ensure each bullet starts with a strong action verb. Use the STAR format: Situation → Task → Action → Result (with numbers!)';
+  suggestions.appendChild(generic);
+
+  // Keywords
+  const kw = document.getElementById('resumeKeywords');
+  kw.innerHTML = data.keywords.map(k => {
+    const present = text.toLowerCase().includes(k.toLowerCase());
+    return `<span style="display:inline-block;padding:0.3rem 0.7rem;border-radius:100px;font-size:0.75rem;font-weight:600;background:${present ? 'rgba(0,230,118,0.15)' : 'rgba(255,64,129,0.1)'};color:${present ? 'var(--green)' : 'var(--rose)'};border:1px solid ${present ? 'rgba(0,230,118,0.3)' : 'rgba(255,64,129,0.3)'}">${present ? '✅' : '➕'} ${k}</span>`;
+  }).join(' ');
+
+  // Tips
+  const tipsEl = document.getElementById('resumeTips');
+  tipsEl.innerHTML = data.tips.map(t => `<div style="display:flex;gap:0.5rem;align-items:flex-start;margin-bottom:0.6rem;font-size:0.85rem;color:var(--muted);"><span style="color:var(--gold);flex-shrink:0;">→</span><span>${t}</span></div>`).join('');
+
+  document.getElementById('resumeResult').style.display = 'block';
+  document.getElementById('resumeResult').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/* ══════════════════════════════════════
+   TOOL 7: STARTUP IDEAS
+══════════════════════════════════════ */
+const startupIdeas = [
+  { id:'tech_zero', title:'AI-Powered Local Directory', desc:'WhatsApp chatbot for local businesses. Collect ₹500-1000/month from each business in your mohalla. Zero cost, phone-only operation.', tags:['Zero Budget','WhatsApp','Local'], potential:'₹20K-50K/month' },
+  { id:'social_zero', title:'Micro Influencer Management Agency', desc:'Manage 10-20 nano influencers (1K-10K followers). Charge brands ₹5K-20K per campaign. You need only a phone and communication skills.', tags:['Zero Budget','Social Media','Agency'], potential:'₹30K-1L/month' },
+  { id:'teach_zero', title:'WhatsApp Study Groups', desc:'Charge ₹99-299/month for curated study materials, past papers, and doubt-solving for competitive exams. 100 students = ₹30K/month.', tags:['Zero Budget','Education','Recurring'], potential:'₹15K-50K/month' },
+  { id:'cook_zero', title:'Tiffin Service Startup', desc:'Home-cooked lunch tiffins for office areas. ₹150-250 per tiffin, 50 customers = ₹7,500/day. Minimal investment, huge demand.', tags:['Zero Budget','Food','Daily Revenue'], potential:'₹60K-1.5L/month' },
+  { id:'write_zero', title:'Regional Language Content Agency', desc:'Hindi/regional YouTube scripts, website content. Brands pay ₹500-3000 per article. 10 clients monthly = serious money.', tags:['Zero Budget','Writing','Freelance'], potential:'₹20K-80K/month' },
+  { id:'tech_low', title:'Hyperlocal Service App', desc:'Build a simple app connecting plumbers, electricians, carpenters in your city. Take 15-20% commission per booking. Needs ₹30-50K for development.', tags:['Low Budget','App','Services'], potential:'₹50K-3L/month' },
+  { id:'design_low', title:'Wedding & Event Design Studio', desc:'Offer logo, invitation, and social media design for local weddings & businesses. ₹5K-25K per project. 5 clients/month = great income!', tags:['Low Budget','Design','Events'], potential:'₹40K-1.5L/month' },
+  { id:'photo_low', title:'Product Photography + E-Commerce Setup', desc:'Help local businesses sell on Flipkart/Amazon. Charge ₹3K-10K per brand setup + monthly management. Booming with D2C trend.', tags:['Low Budget','Photography','E-Commerce'], potential:'₹50K-2L/month' },
+  { id:'sales_low', title:'B2B Sales Partnership', desc:'Become sales partner for SaaS tools (CRMs, accounting software). Earn 20-30% recurring commission. Need only laptop and communication skills.', tags:['Low Budget','Sales','Recurring Income'], potential:'₹40K-2L/month' },
+  { id:'tech_med', title:'SaaS for Small Indian Retailers', desc:'Simple inventory + billing software for kirana shops. ₹299-999/month subscription. India has 12 million kirana stores = massive TAM!', tags:['Medium Budget','SaaS','B2B'], potential:'₹2L-20L/month' },
+  { id:'social_med', title:'Regional OTT Short Video Platform', desc:'A vernacular short-video platform for one regional language. Partner with local creators. Monetize through brand deals and ads. High viral potential!', tags:['Medium Budget','Media','Tech'], potential:'₹5L-50L/month' },
+  { id:'teach_med', title:'Tier-2 City EdTech', desc:'Video courses for competitive exams in your regional language. Charge ₹999-4999. If 1000 students enroll = ₹1-5 Cr revenue. Huge untapped market!', tags:['Medium Budget','EdTech','Scale'], potential:'₹5L-1Cr+/year' },
+  { id:'tech_high', title:'AgriTech Marketplace', desc:'Connect farmers directly to urban consumers and restaurants. Cut 3-4 middlemen. Farmers earn more, consumers pay less, you take 8-12% cut.', tags:['High Budget','AgriTech','Impact'], potential:'₹10L-1Cr/month' },
+  { id:'sales_high', title:'Electric Vehicle Servicing Franchise', desc:'EV adoption is exploding. Set up a brand-agnostic EV service center. Already ₹5-8L investment, but first-mover advantage in smaller cities is massive.', tags:['High Budget','EV','Franchise'], potential:'₹3L-15L/month' },
+];
+
+function generateStartup() {
+  const budget = document.getElementById('startupBudget').value;
+  const city = document.getElementById('startupCity').value;
+  const skills = ['tech','design','social','teach','cook','sales','photo','write'].filter(s => document.getElementById('sk_'+s)?.checked);
+
+  let pool = startupIdeas.filter(idea => idea.id.includes(budget) || budget === 'zero' && idea.id.includes('zero'));
+  if (pool.length === 0) pool = startupIdeas.filter(idea => idea.id.includes(budget));
+  if (pool.length === 0) pool = startupIdeas;
+
+  const shuffled = [...pool].sort(() => Math.random() - 0.5).slice(0, 3);
+  const cards = document.getElementById('startupCards');
+  cards.innerHTML = shuffled.map((idea, i) => `
+    <div class="startup-card" style="animation-delay:${i*0.1}s">
+      <div class="startup-card-title">${['🥇','🥈','🥉'][i]} ${idea.title}</div>
+      <div class="startup-card-desc">${idea.desc}</div>
+      <div style="margin-top:0.5rem;">
+        ${idea.tags.map(t => `<span class="startup-tag">${t}</span>`).join('')}
+        <span style="display:inline-block;padding:0.2rem 0.5rem;border-radius:100px;font-size:0.7rem;background:rgba(0,230,118,0.1);color:var(--green);margin-top:0.3rem;">💰 ${idea.potential}</span>
+      </div>
+    </div>
+  `).join('');
+  document.getElementById('startupResult').style.display = 'block';
+  document.getElementById('startupResult').scrollIntoView({ behavior:'smooth' });
+}
+
+function shareStartup() {
+  const text = encodeURIComponent(`🚀 SceneKyaHai Startup Idea Generator!\n\nMuze 3 killer startup ideas mile!\n\nApna ideas lo: scenekyahai.com`);
+  window.open(`https://wa.me/?text=${text}`, '_blank');
+}
+
+/* ══════════════════════════════════════
+   TOOL 8: PHONE ADDICTION TEST
+══════════════════════════════════════ */
+const addQuestions = [
+  { q: "Subah uthte hi phone check karte ho?", opts: [["Haan, aankhein bhi nahi khuli 😅", 10], ["Usually haan", 7], ["Kabhi kabhi", 4], ["Nahi, 30 min baad", 0]] },
+  { q: "Phone ke bina ek din ka test loge?", opts: [["Nahi bhai, I'll die", 10], ["Maybe... khana toh order karna hai", 7], ["Thoda mushkil hoga", 4], ["Haan, koi problem nahi", 0]] },
+  { q: "Roz screen time kitna hai?", opts: [["8+ ghante – yeh toh normal hai", 10], ["5-8 ghante", 7], ["3-5 ghante", 4], ["2 ghante se kam", 0]] },
+  { q: "Khana khaate waqt phone?", opts: [["Always – food without Reels is bland", 10], ["Aksar haan", 7], ["Kabhi kabhi", 4], ["Nahi, eating time is eating time", 0]] },
+  { q: "Notification aane ke baad check karne mein?", opts: [["10 seconds ke andar 🚀", 10], ["Within 5 minutes", 7], ["Jab time ho", 4], ["Hours baad, no urgency", 0]] },
+  { q: "Last time phone nahi tha 4+ ghante?", opts: [["Yaad nahi, 2019 mein shayad", 10], ["2-3 mahine pehle", 7], ["Last month", 4], ["Regular – nature time etc.", 0]] },
+  { q: "Phone ki battery 20% pe?", opts: [["EMERGENCY MODE ON 🚨", 10], ["Charger dhundna shuru", 7], ["Kabhi na kabhi charge ho jayega", 4], ["I plan better, always 50%+", 0]] },
+  { q: "Social media ne mood affect kiya aaj?", opts: [["Haan, someone's life is better than mine 😭", 10], ["Thoda hua", 7], ["Not really noticed", 4], ["Nahi, I control my feed", 0]] },
+  { q: "Dosto ke saath hote hue bhi phone use?", opts: [["Phone mere best friend hai 📱", 10], ["Aksar scroll karta/karti hoon", 7], ["Only if important notification", 4], ["Phone away when with people", 0]] },
+  { q: "Raat ko sone se pehle kab tak phone use?", opts: [["Neend aane tak – 2-3 AM bhi", 10], ["11-12 PM tak", 7], ["9-10 PM tak", 4], ["Phone bedroom mein nahi jaata", 0]] }
+];
+
+const addResults = [
+  { min:0, max:25, emoji:'🧘', title:'Digital Minimalist! 🌿', desc:'Wah bhai! Tu actually apni zindagi ji raha/rahi hai, screen pe nahi. This is RARE in India.', warning:'None! You\'re doing great. Just make sure you\'re staying connected with loved ones IRL too 💚' },
+  { min:26, max:50, emoji:'😊', title:'Healthy User 👍', desc:'Tu phone use karta/karti hai wisely. Minor dependencies hain but nothing alarming.', warning:'Watch out – social media comparison trap se bachna. Your real life > anyone\'s Instagram 🌟' },
+  { min:51, max:70, emoji:'😬', title:'Borderline Addicted ⚠️', desc:'Tu 1-2 steps door hai real addiction se. Abhi fix karo before it gets serious.', warning:'⚠️ Try "Phone-Free Hour" daily. App limits lagao. Real conversations miss ho rahi hain tujhe!' },
+  { min:71, max:85, emoji:'📱', title:'Definitely Addicted 🚨', desc:'Tera phone teri life control kar raha hai. Digital detox ZAROOR chahiye.', warning:'🚨 Serious warning: Studies show 7h+ daily phone use linked to anxiety and poor relationships. Please try a 24hr detox this weekend!' },
+  { min:86, max:100, emoji:'💀', title:'Phone is Your Personality 💀', desc:'Bhai tujhe aur tere phone ko alag karna pad sakta hai via surgery. You ARE your phone.', warning:'🆘 INTERVENTION NEEDED: Please delete Instagram for 1 week. Your brain is being rewired. Screen time is literally stealing your life years!' }
+];
+
+let addIdx=0, addScore=0;
+function initAddictionQuiz() { addIdx=0; addScore=0; renderAddQuestion(); }
+function renderAddQuestion() {
+  const q = addQuestions[addIdx];
+  document.getElementById('addQ').textContent = q.q;
+  document.getElementById('addQuestionNum').textContent = `Question ${addIdx+1} of ${addQuestions.length}`;
+  document.getElementById('addProgress').style.width = `${(addIdx/addQuestions.length)*100}%`;
+  const opts = document.getElementById('addOptions');
+  opts.innerHTML = '';
+  q.opts.forEach(([text, score]) => {
+    const btn = document.createElement('button');
+    btn.className = 'quiz-option';
+    btn.textContent = text;
+    btn.onclick = () => { addScore += score; addIdx++; if(addIdx < addQuestions.length) renderAddQuestion(); else showAddResult(); };
+    opts.appendChild(btn);
+  });
+  document.getElementById('addictionQuizWrap').style.display='block';
+  document.getElementById('addResult').classList.remove('show');
+}
+function showAddResult() {
+  const maxScore = addQuestions.length * 10;
+  const pct = Math.round((addScore/maxScore)*100);
+  const res = addResults.find(r => pct >= r.min && pct <= r.max) || addResults[2];
+  document.getElementById('addEmoji').textContent = res.emoji;
+  document.getElementById('addTitle').textContent = res.title;
+  document.getElementById('addDesc').textContent = res.desc;
+  document.getElementById('addWarning').textContent = res.warning;
+  document.getElementById('addPctLabel').textContent = pct + '%';
+  document.getElementById('addictionQuizWrap').style.display='none';
+  document.getElementById('addResult').classList.add('show');
+  setTimeout(() => {
+    const m = document.getElementById('addMeter');
+    if (m) { m.style.width = pct+'%'; m.textContent = pct+'%'; }
+  }, 100);
+}
+function restartAddiction() { document.getElementById('addResult').classList.remove('show'); initAddictionQuiz(); }
+function shareAddiction() {
+  const title = document.getElementById('addTitle').textContent;
+  const pct = document.getElementById('addPctLabel').textContent;
+  const text = encodeURIComponent(`📱 SceneKyaHai Phone Addiction Test:\n\nResult: ${title}\nAddiction Level: ${pct}\n\nApna check karo: scenekyahai.com`);
+  window.open(`https://wa.me/?text=${text}`, '_blank');
+}
+
+/* ══════════════════════════════════════
+   TOOL 9: CAPTION GENERATOR
+══════════════════════════════════════ */
+const captions = {
+  gym: {
+    savage: { hinglish:["Jism bana raha hoon, excuses nahi 🔥","Pain temporary hai, progress permanent 💪","Log bol rahe the nahi hoga – gym update 😈","Soft life is for soft people. Bhai main nahi 🏋️"],english:["They doubted me. New physique loading... 💪","Rest day? Never heard of it 😤","Pain is just weakness leaving the body. Bye weakness 👋"],hindi:["जो सोचते थे नहीं होगा, उन्हें results से जवाब दूंगा 🔥"] },
+    funny: { hinglish:["Gym gaya, kuch nahi hua – but Instagram story toh bani 😂","Leg day? Never skipped... the photo 📸"],english:["Went to the gym. Saw my reflection. Left immediately. 😂"] },
+    aesthetic: { hinglish:["Khud se wada kiya tha, roz nibha raha hoon ✨","Sweat is just fat crying 💦"],english:["Building the best version of myself. One rep at a time 🌅"] },
+    motivational: { hinglish:["Today's pain = Tomorrow's strength 🔥 Keep going!","Hard work beats talent when talent doesn't work hard 💪"],english:["Champions aren't made in gyms. But I start here 🏆"] },
+    desi: { hinglish:["Bhai kya scene hai – body bana raha hoon duniya jalane ke liye 🔥","Sabka trainer dekha, khud ka bahana nahi chala 😤"] }
+  },
+  breakup: {
+    savage: { hinglish:["Glow up is the best revenge – update aa gaya hai 📈","Block kiya? Haan, upgrade ke baad space nahi tha 😌"],english:["My ex texted 'I miss you'. Wrong number I guess 😂"],hindi:["जाने दिया, क्योंकि अपनी value मुझे पता है 👑"] },
+    funny: { hinglish:["Finally single – ab wallet bhi relief mein hai 😂","Relationship status: Netflix se happy hoon 🎬"],english:["My last relationship: I loved them. They loved red flags. 🚩"] },
+    aesthetic: { hinglish:["Jo hoga, ache ke liye hoga ✨ Khud pe focus", "Nayi subah, nayi zindagi 🌅"],english:["Not all storms come to destroy. Some clear your path 🌤️"] },
+    motivational: { hinglish:["Yeh chapter khatam, nayi kahani shuru 🔥"],english:["Closed that chapter. The next one is about me 💛"] },
+    desi: { hinglish:["Bhai chhod yaar – kuch cheezein aisi hoti hain jo jaani chahiye 🙏","Maa ke haath ka khaana > kisi bhi relationship 😂"] }
+  },
+  money: {
+    savage: { hinglish:["Paisa bolega toh log sunenge – yahi sach hai 💰","Poor mindset: spend karo. Rich mindset: invest karo 📈"],english:["My investment portfolio is my personality now 📊"],hindi:["पैसे से खुशी नहीं मिलती? – try kiya kya? 💸"] },
+    funny: { hinglish:["Budget: infinite scroll, zero balance 😂","Salary aayi, SIP gayi, dreams baaki 🤣"],english:["I'm not broke. I'm pre-rich. Different mindset. 😂"] },
+    aesthetic: { hinglish:["Building quietly, launching loudly 🔥","Dheeray dheeray... lekin seedha Crorepati ki taraf ✨"],english:["Compound interest is the 8th wonder. Working smarter every day 🌱"] },
+    motivational: { hinglish:["5 saal kaam karo jaise koi nahi karta, phir jiyo jaise sab karte hain 🚀"],english:["The grind now. The lifestyle later. Stay focused 💡"] },
+    desi: { hinglish:["Bhai EMI se dar mat – sahi jagah invest karo 📈","Chai budget cut kiya, SIP mein daala – adulting hai yeh 😌"] }
+  },
+  food: {
+    savage: { hinglish:["Diet kal se – aaj ka khaana judge mat karo 😤","Calories don't count on cheat day... which is daily 😈"],english:["My fitness goal: be able to carry all groceries in one trip 💪"] },
+    funny: { hinglish:["Swiggy ka bill > bank balance. Help. 😂","Ghar ka khaana maa ka but kitchen mera 🍕"],english:["I followed my heart and it led me to the fridge. No regrets. 🍔"] },
+    aesthetic: { hinglish:["Khaane mein khushi dhundh li – baaki sab baad mein ✨"],english:["Good food is the foundation of genuine happiness 🌿"] },
+    motivational: { hinglish:["Khud pakao, khud khao – self-reliance hi self-love hai 🍳"],english:["Cooking for yourself is the ultimate act of self-care 💛"] },
+    desi: { hinglish:["Ghar ka khaana best – Swiggy waale sun rahe ho? 🙏","Dal chawal life hai bhai, sab kuch explain ho gaya ❤️"] }
+  },
+  travel: {
+    savage: { hinglish:["Opinions > Budget. Passport stamp bahut zaroor hai 🌍","Office? Nope. Mountains 🏔️"],english:["Not all who wander are lost. Some just have good wifi 📶"] },
+    funny: { hinglish:["Travel blogger banna chahta/chahti tha/thi – budget ne hasa diya 😂"],english:["My travel budget: spent on food. Regrets: zero 🍜"] },
+    aesthetic: { hinglish:["Safar mein hi zindagi hai – destination sirf bahana 🌅"],english:["Not all those who wander are lost 🌍✨"] },
+    motivational: { hinglish:["Bhai ghar se nikal – duniya badi hai! 🚀"],english:["Travel far enough to meet yourself 🌏"] },
+    desi: { hinglish:["Goa plan hua? Roz! Gaya? Kabhi nahi 😂","Mountains mein WiFi nahi – finally brain reboot ✨"] }
+  }
+};
+
+const hashtags = {
+  gym: '#GymMotivation #FitnessIndia #DesiGains #BodyTransformation #GymLife #FitIndia #WorkoutMotivation #IndianFitness',
+  breakup: '#MoveOn #GlowUp #SelfLove #NewChapter #StrongerNow #SingleLife #BreakupRecovery #SelfGrowth',
+  money: '#InvestIndia #FinancialFreedom #MoneyMindset #WealthBuilding #MutualFunds #SIPIndia #FinanceTips #MoneyTalks',
+  food: '#IndianFood #FoodPhotography #FoodieIndia #HomeCooking #Foodstagram #DesiFood #FoodBlogger #EatLocal',
+  travel: '#TravelIndia #ExploreIndia #Wanderlust #TravelPhotography #IndiaTravel #IncredibleIndia #TravelBlogger #TravelDiaries',
+  success: '#Success #Achievement #Grind #Hustle #IndianAchiever #MotivationIndia #Winning #NextLevel',
+  motivation: '#Motivation #KeepGoing #NeverGiveUp #DesiMotivation #MindsetShift #IndianYouth #GrowthMindset',
+  friendship: '#Friends #Squad #Friendship #Dosti #FriendshipGoals #BestFriends #IndianFriends',
+  bored: '#MondayVibes #Relatable #IndianProblems #WFH #MondayMood #Office #Adulting',
+  glow: '#GlowUp #SelfCare #SelfLove #Confidence #InnerGlow #PersonalGrowth #YouAreEnough'
+};
+
+function generateCaptions() {
+  const topic = document.getElementById('capTopic').value;
+  const vibe = document.getElementById('capVibe').value;
+  const lang = document.getElementById('capLang').value;
+
+  const pool = captions[topic]?.[vibe]?.[lang === 'english' ? 'english' : lang === 'hindi' ? 'hindi' : 'hinglish']
+    || captions[topic]?.[vibe]?.hinglish
+    || ['Kuch toh likho bhai – inspiration aa jaayega! 🔥', 'Scene kya hai aaj? Let them wonder 😏', 'Life is short. Post daily 📸'];
+
+  const tags = hashtags[topic] || '#SceneKyaHai #India #Viral #Trending';
+  const list = document.getElementById('captionsList');
+  list.innerHTML = pool.map(cap => `
+    <div class="caption-item" onclick="copyCap(this)">
+      <span class="caption-copy">Copy</span>
+      <div>${cap}</div>
+      <span class="hashtags">${tags.split(' ').slice(0,6).join(' ')}</span>
+    </div>
+  `).join('');
+  document.getElementById('captionResult').style.display = 'block';
+  document.getElementById('captionResult').scrollIntoView({ behavior:'smooth' });
+}
+
+function copyCap(el) {
+  const text = el.querySelector('div').textContent + '\n' + el.querySelector('.hashtags').textContent;
+  navigator.clipboard.writeText(text);
+  const copyBtn = el.querySelector('.caption-copy');
+  copyBtn.textContent = '✅ Copied!';
+  setTimeout(() => copyBtn.textContent = 'Copy', 2000);
+}
+
+function shareCaptions() {
+  const text = encodeURIComponent(`🎥 SceneKyaHai Caption Generator:\n\nFire captions generate karo apne Reels ke liye!\n\nFree tool: scenekyahai.com`);
+  window.open(`https://wa.me/?text=${text}`, '_blank');
+}
+
+/* ══════════════════════════════════════
+   TOOL 10: PERSONALITY ANALYZER
+══════════════════════════════════════ */
+const perQuestions = [
+  { q: "Ek ghar aaya – usmein sirf ek room hai jinmein 10 books, 10 plants, ya 10 gadgets hain. Tu konsa room choose karega/karegi?", opts: [["📚 Books – knowledge is power", 'A'], ["🌿 Plants – life and peace", 'B'], ["⚙️ Gadgets – innovation", 'C'], ["No preference, I'd burn the house 😂", 'D']] },
+  { q: "Tu ek superhero hai – teri power kya hai?", opts: [["🔮 Mind reading – know everything", 'A'], ["⏰ Time control – fix mistakes", 'B'], ["🌊 Emotion control – peace for all", 'C'], ["💰 Money manifestation", 'D']] },
+  { q: "Doston ka group teri pehchaan kaise karta hai?", opts: [["The planner – sab plans mujhse", 'A'], ["The vibe – main hoon toh mahaul hai", 'B'], ["The honest one – seedhi baat", 'C'], ["The mysterious one – koi samajh nahi paya", 'D']] },
+  { q: "Ek deserted island pe 3 cheez le ja sakte ho:", opts: [["📖 Notebook, lighter, knife", 'A'], ["🎵 Music player, hammock, fruits", 'B'], ["📡 Satellite phone, solar charger, water filter", 'C'], ["Mirror, makeup, someone interesting 😂", 'D']] },
+  { q: "Tujhe pata chala ki tu 1 week ke liye past mein ja sakta/sakti hai – kahan?", opts: [["Mughal era – architecture & culture", 'A'], ["2000s – simpler & fun times", 'B'], ["Future – see what happens", 'C'], ["I'd change my biggest mistake", 'D']] },
+  { q: "Log tujhse most often kya maangne aate hain?", opts: [["💡 Advice – meri soch pe trust hai", 'A'], ["😂 Energy/fun – main hoon toh scene hai", 'B'], ["🤝 Help – main dependable hoon", 'C'], ["🤫 Secrets – main sab suun sakta/sakti hoon", 'D']] },
+  { q: "Teri ideal Sunday?", opts: [["📝 Learn something new + plan the week", 'A'], ["🎉 Friends, fun, music, food", 'B'], ["😴 Slow morning, long walk, no plans", 'C'], ["🎯 Work on my passion project", 'D']] },
+  { q: "Ek random animal se personality match karein toh?", opts: [["🦅 Eagle – sees everything, flies high", 'A'], ["🐬 Dolphin – social, joyful, smart", 'B'], ["🐺 Wolf – loyal pack, independent", 'C'], ["🦊 Fox – clever, adaptive, mysterious", 'D']] }
+];
+
+const personalities = {
+  A: { emoji:'🔮', title:'The Visionary Mind', subtitle:'INTJ-coded | Strategic Thinker', desc:'Tu future dekh sakta/sakti hai jab baki log abhi mein hain. Teri analytical depth aur pattern recognition extraordinary hai. Log tujhe mysterious paate hain kyunki teri brain speed normal nahi hai. Teri Achilles heel: overthinking aur perfectionism.', traits:['Strategic','Analytical','Independent','Complex','Visionary'] },
+  B: { emoji:'⚡', title:'The Electric Soul', subtitle:'ENFP-coded | Magnetic Charisma', desc:'Tu literally room ki energy change kar deta/deti hai. People are drawn to you without understanding why. Teri creativity aur enthusiasm contagious hai. Challenge: tu bahut zyada logon ko please karna chahta/chahti hai – learn to say no!', traits:['Charismatic','Creative','Optimistic','Empathetic','Spontaneous'] },
+  C: { emoji:'🛡️', title:'The Trusted Guardian', subtitle:'INFJ-coded | Rare Empath', desc:'Tu woh hai jo actually sun ta/ti hai. People come to you because they feel safe. Teri intuition almost supernatural hai – tu feel kar sakta/sakti hai jab kuch sahi nahi. But boundaries lagna seekh – duniya ki takleef teri nahi hai!', traits:['Empathetic','Loyal','Intuitive','Deep','Protective'] },
+  D: { emoji:'🦊', title:'The Wild Card', subtitle:'ENTP-coded | Chaos Architect', desc:'Tujhe predict karna impossible hai – yahi teri power hai. Tu jo cheez touch karta/karti hai use interesting bana deta/deti hai. Teri intelligence unconventional hai. Tu rules ko rules isliye nahi maanta/maanti kyunki "someone made them up."', traits:['Unpredictable','Witty','Adaptive','Bold','Magnetic'] }
+};
+
+let perIdx=0, perAnswers=[];
+function initPersonalityQuiz() { perIdx=0; perAnswers=[]; renderPerQuestion(); }
+function renderPerQuestion() {
+  const q = perQuestions[perIdx];
+  document.getElementById('perQ').textContent = q.q;
+  document.getElementById('perQuestionNum').textContent = `Question ${perIdx+1} of ${perQuestions.length}`;
+  document.getElementById('perProgress').style.width = `${(perIdx/perQuestions.length)*100}%`;
+  const opts = document.getElementById('perOptions');
+  opts.innerHTML = '';
+  q.opts.forEach(([text, type]) => {
+    const btn = document.createElement('button');
+    btn.className = 'quiz-option';
+    btn.textContent = text;
+    btn.onclick = () => { perAnswers.push(type); perIdx++; if(perIdx < perQuestions.length) renderPerQuestion(); else showPerResult(); };
+    opts.appendChild(btn);
+  });
+  document.getElementById('personalityQuizWrap').style.display='block';
+  document.getElementById('perResult').classList.remove('show');
+}
+function showPerResult() {
+  const counts = {};
+  perAnswers.forEach(a => counts[a] = (counts[a]||0)+1);
+  const winner = Object.entries(counts).sort((x,y)=>y[1]-x[1])[0][0];
+  const p = personalities[winner] || personalities.A;
+  document.getElementById('perEmoji').textContent = p.emoji;
+  document.getElementById('perTitle').textContent = p.title;
+  document.getElementById('perSubtitle').textContent = p.subtitle;
+  document.getElementById('perDesc').textContent = p.desc;
+  document.getElementById('perTraits').innerHTML = p.traits.map(t =>
+    `<span style="background:rgba(255,153,51,0.1);border:1px solid rgba(255,153,51,0.3);color:var(--saffron);padding:0.3rem 0.8rem;border-radius:100px;font-size:0.75rem;font-weight:600;">${t}</span>`
+  ).join('');
+  document.getElementById('personalityQuizWrap').style.display='none';
+  document.getElementById('perResult').classList.add('show');
+}
+function restartPersonality() { document.getElementById('perResult').classList.remove('show'); initPersonalityQuiz(); }
+function sharePersonality() {
+  const title = document.getElementById('perTitle').textContent;
+  const sub = document.getElementById('perSubtitle').textContent;
+  const text = encodeURIComponent(`😈 SceneKyaHai Personality Test:\n\n${title}\n${sub}\n\nApna personality jaano: scenekyahai.com`);
+  window.open(`https://wa.me/?text=${text}`, '_blank');
+}
+</script>
+</body>
+</html>
